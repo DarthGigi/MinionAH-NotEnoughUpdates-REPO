@@ -12911,23 +12911,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Hay_Bale"
     ]
   },
-  "ENCHANTED_ICE": {
-    "name": "§aEnchanted Ice",
-    "recipe": {
-      "A1": "",
-      "B1": "ICE;32",
-      "C1": "",
-      "A2": "ICE;32",
-      "B2": "ICE;32",
-      "C2": "ICE;32",
-      "A3": "",
-      "B3": "ICE;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ice"
-    ]
-  },
   "ENCHANTED_INK_SACK": {
     "name": "§aEnchanted Ink Sac",
     "recipe": {
