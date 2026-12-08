@@ -2148,23 +2148,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Red_Panda_Shard"
     ]
   },
-  "AUTO_SMELTER": {
-    "name": "§fAuto Smelter",
-    "recipe": {
-      "A1": "COBBLESTONE;8",
-      "B1": "COBBLESTONE;8",
-      "C1": "COBBLESTONE;8",
-      "A2": "COBBLESTONE;8",
-      "B2": "COAL;1",
-      "C2": "COBBLESTONE;8",
-      "A3": "COBBLESTONE;8",
-      "B3": "COBBLESTONE;8",
-      "C3": "COBBLESTONE;8"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Auto_Smelter"
-    ]
-  },
   "AUTOPET_RULES_2": {
     "name": "§cAutopet Rules 2-Pack",
     "recipe": {
@@ -2361,23 +2344,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Backwater_Necklace"
-    ]
-  },
-  "BAIT_RING": {
-    "name": "§9Bait Ring",
-    "recipe": {
-      "A1": "ENCHANTED_INK_SACK;32",
-      "B1": "ENCHANTED_INK_SACK;32",
-      "C1": "ENCHANTED_INK_SACK;32",
-      "A2": "ENCHANTED_INK_SACK;32",
-      "B2": "ENCHANTED_INK_SACK;32",
-      "C2": "ENCHANTED_INK_SACK;32",
-      "A3": "ENCHANTED_INK_SACK;32",
-      "B3": "ENCHANTED_INK_SACK;32",
-      "C3": "ENCHANTED_INK_SACK;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Bait_Ring"
     ]
   },
   "BAMBOO_BARN_SKIN:1": {
@@ -3971,6 +3937,22 @@
       "https://hypixelskyblock.minecraft.wiki/w/Black_Woolen_Yarn"
     ]
   },
+  "BLADE_OIL:1": {
+    "name": "§9Blade Oil",
+    "recipe": {
+      "A1": "TRADE_TOKEN;64.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "BLAZE_BELT": {
     "name": "§9Blaze Belt",
     "recipe": {
@@ -4365,27 +4347,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Blended_Fish_Mixin"
     ]
   },
-  "BLESSED_BAIT": {
-    "name": "§aBlessed Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "GOLD_BLOCK;1",
-      "B2": "RAW_FISH;1",
-      "C2": "PRISMARINE_CRYSTALS;1",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Blessed_Bait"
-    ]
-  },
-  "BLESSED_FRUIT": {
+  "BLESSED_FRUIT:1": {
     "name": "§9Blessed Fruit",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;1000000",
+      "A1": "TRADE_TOKEN;16.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -4815,23 +4780,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Bookshelf"
     ]
   },
-  "BOOTS_OF_THE_PACK": {
-    "name": "§5Boots of the Pack",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "GOLDEN_TOOTH;1",
-      "B2": "",
-      "C2": "GOLDEN_TOOTH;1",
-      "A3": "ENCHANTED_MUTTON;32",
-      "B3": "",
-      "C3": "ENCHANTED_MUTTON;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Boots_of_the_Pack"
-    ]
-  },
   "BOTANICAL_GREENHOUSE_SKIN": {
     "name": "§9Botanical Garden Greenhouse Skin",
     "recipe": {
@@ -4933,23 +4881,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Bowl"
-    ]
-  },
-  "BOX_OF_SEEDS": {
-    "name": "§9Box of Seeds",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_SEEDS;32",
-      "C1": "",
-      "A2": "ENCHANTED_SEEDS;32",
-      "B2": "ENCHANTED_SEEDS;32",
-      "C2": "ENCHANTED_SEEDS;32",
-      "A3": "",
-      "B3": "ENCHANTED_SEEDS;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Box_of_Seeds"
     ]
   },
   "BRAIDED_GRIFFIN_FEATHER": {
@@ -5298,21 +5229,22 @@
     },
     "wiki": []
   },
-  "BUDGET_HOPPER": {
-    "name": "§aBudget Hopper",
+  "BUCKET_OF_FROGSPAWN": {
+    "name": "§dFrogspawn Bucket",
     "recipe": {
-      "A1": "ENCHANTED_IRON;1",
-      "B1": "",
-      "C1": "ENCHANTED_IRON;1",
-      "A2": "ENCHANTED_IRON;1",
-      "B2": "CHEST;1",
-      "C2": "ENCHANTED_IRON;1",
+      "A1": "LOTUS_DIAMOND;undefined",
+      "B1": "CONDENSED_WATER_LILY;8",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
       "A3": "",
-      "B3": "ENCHANTED_IRON;1",
-      "C3": ""
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Budget_Hopper"
+      "https://hypixelskyblock.minecraft.wiki/w/Frogspawn_Bucket"
     ]
   },
   "BUILDERS_RULER:1": {
@@ -6279,23 +6211,6 @@
     },
     "wiki": []
   },
-  "CARROT_BAIT": {
-    "name": "§fCarrot Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "CARROT_ITEM;1",
-      "B2": "RAW_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Carrot_Bait"
-    ]
-  },
   "CARROT_GENERATOR_1": {
     "name": "§9Carrot Minion I",
     "recipe": {
@@ -6994,23 +6909,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Challenging_Rod"
     ]
   },
-  "CHAMP_ROD": {
-    "name": "§9Rod of Champions",
-    "recipe": {
-      "A1": "ENCHANTED_WATER_LILY;1",
-      "B1": "ENCHANTED_WATER_LILY;1",
-      "C1": "ENCHANTED_WATER_LILY;1",
-      "A2": "ENCHANTED_WATER_LILY;1",
-      "B2": "CHALLENGE_ROD;1",
-      "C2": "ENCHANTED_WATER_LILY;1",
-      "A3": "ENCHANTED_WATER_LILY;1",
-      "B3": "ENCHANTED_WATER_LILY;1",
-      "C3": "ENCHANTED_WATER_LILY;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Rod_of_Champions"
-    ]
-  },
   "CHAMPION": {
     "name": "§fEnchanted Book",
     "recipe": {
@@ -7150,23 +7048,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Chest_Storage"
-    ]
-  },
-  "CHESTPLATE_OF_THE_PACK": {
-    "name": "§5Chestplate of the Pack",
-    "recipe": {
-      "A1": "ENCHANTED_MUTTON;32",
-      "B1": "",
-      "C1": "ENCHANTED_MUTTON;32",
-      "A2": "ENCHANTED_MUTTON;32",
-      "B2": "GOLDEN_TOOTH;1",
-      "C2": "ENCHANTED_MUTTON;32",
-      "A3": "GOLDEN_TOOTH;1",
-      "B3": "GOLDEN_TOOTH;1",
-      "C3": "GOLDEN_TOOTH;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_the_Pack"
     ]
   },
   "CHICKEN_AXE": {
@@ -8024,10 +7905,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Coal_Minion"
     ]
   },
-  "COAL:2": {
+  "COAL:1": {
     "name": "§fCoal",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;8",
+      "A1": "SKYBLOCK_COIN;4",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -8036,7 +7917,7 @@
       "A3": "",
       "B3": "",
       "C3": "",
-      "count": 2
+      "count": 1
     },
     "wiki": []
   },
@@ -8529,23 +8410,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Cocoa_Beans_Minion"
     ]
   },
-  "COIN_TALISMAN": {
-    "name": "§fTalisman of Coins",
-    "recipe": {
-      "A1": "",
-      "B1": "EMERALD;5",
-      "C1": "",
-      "A2": "EMERALD;5",
-      "B2": "GOLD_INGOT;5",
-      "C2": "EMERALD;5",
-      "A3": "",
-      "B3": "EMERALD;5",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Talisman_of_Coins"
-    ]
-  },
   "COLLECTION_DISPLAY": {
     "name": "§aCollection Display",
     "recipe": {
@@ -8615,23 +8479,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Combo_Mania"
-    ]
-  },
-  "COMMON_HOOK": {
-    "name": "§fCommon Hook",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "ENCHANTED_WATER_LILY;1",
-      "A2": "",
-      "B2": "",
-      "C2": "ENCHANTED_WATER_LILY;1",
-      "A3": "",
-      "B3": "ENCHANTED_RAW_FISH;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Common_Hook"
     ]
   },
   "COMPACT": {
@@ -8735,7 +8582,7 @@
     "wiki": []
   },
   "COPPER_ARTIFACT:1": {
-    "name": "§9Copper Artifact",
+    "name": "§9Brass Artifact",
     "recipe": {
       "A1": "SKYBLOCK_COPPER;50000",
       "B1": "COPPER_RING;undefined",
@@ -8752,8 +8599,56 @@
       "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact"
     ]
   },
+  "COPPER_GOLEM": {
+    "name": "§7[Lvl {LVL}] §fCopper Golem",
+    "recipe": {
+      "A1": "GOLEMHEART_CHAMBER;1.0",
+      "B1": "COPPER_INGOT;64",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "COPPER_INGOT:1": {
+    "name": "§fCopper Ingot",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;1.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "COPPER_PICKAXE:1": {
+    "name": "§fCopper Pickaxe",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;20",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "COPPER_RING:1": {
-    "name": "§aCopper Ring",
+    "name": "§aBrass Ring",
     "recipe": {
       "A1": "SKYBLOCK_COPPER;20000",
       "B1": "COPPER_TALISMAN;1",
@@ -8771,7 +8666,7 @@
     ]
   },
   "COPPER_TALISMAN:1": {
-    "name": "§fCopper Talisman",
+    "name": "§fBrass Talisman",
     "recipe": {
       "A1": "SKYBLOCK_COPPER;5000",
       "B1": "",
@@ -8803,23 +8698,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Corrupt_Soil"
-    ]
-  },
-  "CORRUPTED_BAIT": {
-    "name": "§fCorrupted Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "CORRUPTED_FRAGMENT;1",
-      "B2": "MAGMA_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Corrupted_Bait"
     ]
   },
   "COUNTRY_GREENHOUSE_SKIN": {
@@ -9870,23 +9748,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Dante%27s_Ring"
     ]
   },
-  "DARK_BAIT": {
-    "name": "§fDark Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "INK_SACK;1",
-      "B2": "RAW_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Dark_Bait"
-    ]
-  },
   "DARK_GOGGLES:1": {
     "name": "§9Dark Goggles",
     "recipe": {
@@ -10358,23 +10219,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Delirium_Necklace"
-    ]
-  },
-  "DESERT_BIOME_STICK": {
-    "name": "§fDesert Biome Stick",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "SAND;64",
-      "A2": "",
-      "B2": "STICK;1",
-      "C2": "",
-      "A3": "STICK;1",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Desert_Biome_Stick"
     ]
   },
   "DESERT_ISLAND": {
@@ -10892,23 +10736,6 @@
     },
     "wiki": []
   },
-  "DIAMOND_SPREADING": {
-    "name": "§9Diamond Spreading",
-    "recipe": {
-      "A1": "VINE;1",
-      "B1": "VINE;1",
-      "C1": "VINE;1",
-      "A2": "VINE;1",
-      "B2": "ENCHANTED_DIAMOND;1",
-      "C2": "VINE;1",
-      "A3": "VINE;1",
-      "B3": "VINE;1",
-      "C3": "VINE;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Diamond_Spreading"
-    ]
-  },
   "DIAMOND_SWORD": {
     "name": "§aDiamond Sword",
     "recipe": {
@@ -10954,24 +10781,6 @@
       "C3": ""
     },
     "wiki": []
-  },
-  "DIRT_BOTTLE": {
-    "name": "§aDirt Bottle",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;100000",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Dirt_Bottle"
-    ]
   },
   "DIRT-1": {
     "name": "§fCoarse Dirt",
@@ -11108,6 +10917,24 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Ditto_Skull"
+    ]
+  },
+  "DOLPHIN": {
+    "name": "§7[Lvl {LVL}] §fDolphin",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;5000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Dolphin_Pet"
     ]
   },
   "DR_PAPER": {
@@ -11405,23 +11232,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Echolocator"
     ]
   },
-  "EDIBLE_MACE": {
-    "name": "§9Edible Mace",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_MUTTON;9",
-      "C1": "",
-      "A2": "",
-      "B2": "ENCHANTED_MUTTON;9",
-      "C2": "",
-      "A3": "",
-      "B3": "GOLDEN_TOOTH;18",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Edible_Mace"
-    ]
-  },
   "EERIE": {
     "name": "§7[Lvl {LVL}] §fEerie",
     "recipe": {
@@ -11701,74 +11511,6 @@
     },
     "wiki": []
   },
-  "EMERALD_ARMOR_BOOTS": {
-    "name": "§5Emerald Armor Boots",
-    "recipe": {
-      "A1": "ENCHANTED_EMERALD_BLOCK;1",
-      "B1": "",
-      "C1": "ENCHANTED_EMERALD_BLOCK;1",
-      "A2": "ENCHANTED_EMERALD_BLOCK;1",
-      "B2": "",
-      "C2": "ENCHANTED_EMERALD_BLOCK;1",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Boots"
-    ]
-  },
-  "EMERALD_ARMOR_CHESTPLATE": {
-    "name": "§5Emerald Armor Chestplate",
-    "recipe": {
-      "A1": "ENCHANTED_EMERALD_BLOCK;1",
-      "B1": "",
-      "C1": "ENCHANTED_EMERALD_BLOCK;1",
-      "A2": "ENCHANTED_EMERALD_BLOCK;1",
-      "B2": "ENCHANTED_EMERALD_BLOCK;1",
-      "C2": "ENCHANTED_EMERALD_BLOCK;1",
-      "A3": "ENCHANTED_EMERALD_BLOCK;1",
-      "B3": "ENCHANTED_EMERALD_BLOCK;1",
-      "C3": "ENCHANTED_EMERALD_BLOCK;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Chestplate"
-    ]
-  },
-  "EMERALD_ARMOR_HELMET": {
-    "name": "§5Emerald Armor Helmet",
-    "recipe": {
-      "A1": "ENCHANTED_EMERALD_BLOCK;1",
-      "B1": "ENCHANTED_EMERALD_BLOCK;1",
-      "C1": "ENCHANTED_EMERALD_BLOCK;1",
-      "A2": "ENCHANTED_EMERALD_BLOCK;1",
-      "B2": "",
-      "C2": "ENCHANTED_EMERALD_BLOCK;1",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Helmet"
-    ]
-  },
-  "EMERALD_ARMOR_LEGGINGS": {
-    "name": "§5Emerald Armor Leggings",
-    "recipe": {
-      "A1": "ENCHANTED_EMERALD_BLOCK;1",
-      "B1": "ENCHANTED_EMERALD_BLOCK;1",
-      "C1": "ENCHANTED_EMERALD_BLOCK;1",
-      "A2": "ENCHANTED_EMERALD_BLOCK;1",
-      "B2": "",
-      "C2": "ENCHANTED_EMERALD_BLOCK;1",
-      "A3": "ENCHANTED_EMERALD_BLOCK;1",
-      "B3": "",
-      "C3": "ENCHANTED_EMERALD_BLOCK;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Armor_Leggings"
-    ]
-  },
   "EMERALD_ARTIFACT": {
     "name": "§9Emerald Artifact",
     "recipe": {
@@ -12023,23 +11765,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Emerald_Minion"
     ]
   },
-  "EMERALD_RING": {
-    "name": "§aEmerald Ring",
-    "recipe": {
-      "A1": "ENCHANTED_EMERALD;4",
-      "B1": "ENCHANTED_EMERALD;4",
-      "C1": "ENCHANTED_EMERALD;4",
-      "A2": "ENCHANTED_EMERALD;4",
-      "B2": "",
-      "C2": "ENCHANTED_EMERALD;4",
-      "A3": "ENCHANTED_EMERALD;4",
-      "B3": "ENCHANTED_EMERALD;4",
-      "C3": "ENCHANTED_EMERALD;4"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Ring"
-    ]
-  },
   "EMERALD_TIPPED_ARROW:64": {
     "name": "§aEmerald-tipped Arrow",
     "recipe": {
@@ -12057,6 +11782,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Emerald-tipped_Arrow"
     ]
+  },
+  "EMERALD:1": {
+    "name": "§fEmerald",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;12.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "EMPTY_CHUM_BUCKET:1": {
     "name": "§fEmpty Chum Bucket",
@@ -12402,7 +12143,7 @@
     ]
   },
   "ENCHANTED_CLAY_BLOCK": {
-    "name": "§9Enchanted Clay Block",
+    "name": "§9Enchanted Clay",
     "recipe": {
       "A1": "",
       "B1": "ENCHANTED_CLAY_BALL;32",
@@ -12433,40 +12174,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Tropical_Fish"
-    ]
-  },
-  "ENCHANTED_COAL_BLOCK": {
-    "name": "§9Enchanted Coal Block",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_COAL;32",
-      "C1": "",
-      "A2": "ENCHANTED_COAL;32",
-      "B2": "ENCHANTED_COAL;32",
-      "C2": "ENCHANTED_COAL;32",
-      "A3": "",
-      "B3": "ENCHANTED_COAL;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Coal_Block"
-    ]
-  },
-  "ENCHANTED_COBBLESTONE": {
-    "name": "§aEnchanted Cobblestone",
-    "recipe": {
-      "A1": "",
-      "B1": "COBBLESTONE;32",
-      "C1": "",
-      "A2": "COBBLESTONE;32",
-      "B2": "COBBLESTONE;32",
-      "C2": "COBBLESTONE;32",
-      "A3": "",
-      "B3": "COBBLESTONE;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Cobblestone"
     ]
   },
   "ENCHANTED_COCOA": {
@@ -12571,23 +12278,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Dandelion"
     ]
   },
-  "ENCHANTED_DIAMOND_BLOCK": {
-    "name": "§9Enchanted Diamond Block",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_DIAMOND;32",
-      "C1": "",
-      "A2": "ENCHANTED_DIAMOND;32",
-      "B2": "ENCHANTED_DIAMOND;32",
-      "C2": "ENCHANTED_DIAMOND;32",
-      "A3": "",
-      "B3": "ENCHANTED_DIAMOND;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Diamond_Block"
-    ]
-  },
   "ENCHANTED_EGG": {
     "name": "§9Enchanted Egg",
     "recipe": {
@@ -12603,23 +12293,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Egg"
-    ]
-  },
-  "ENCHANTED_EMERALD_BLOCK": {
-    "name": "§9Enchanted Emerald Block",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_EMERALD;32",
-      "C1": "",
-      "A2": "ENCHANTED_EMERALD;32",
-      "B2": "ENCHANTED_EMERALD;32",
-      "C2": "ENCHANTED_EMERALD;32",
-      "A3": "",
-      "B3": "ENCHANTED_EMERALD;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Emerald_Block"
     ]
   },
   "ENCHANTED_ENDER_PEARL": {
@@ -12928,23 +12601,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Ink_Sac"
     ]
   },
-  "ENCHANTED_IRON_BLOCK": {
-    "name": "§9Enchanted Iron Block",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_IRON;32",
-      "C1": "",
-      "A2": "ENCHANTED_IRON;32",
-      "B2": "ENCHANTED_IRON;32",
-      "C2": "ENCHANTED_IRON;32",
-      "A3": "",
-      "B3": "ENCHANTED_IRON;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Iron_Block"
-    ]
-  },
   "ENCHANTED_JACK_O_LANTERN": {
     "name": "§aLantern Helmet",
     "recipe": {
@@ -12960,40 +12616,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Lantern_Helmet"
-    ]
-  },
-  "ENCHANTED_LAPIS_LAZULI_BLOCK": {
-    "name": "§9Enchanted Lapis Lazuli Block",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_LAPIS_LAZULI;32",
-      "C1": "",
-      "A2": "ENCHANTED_LAPIS_LAZULI;32",
-      "B2": "ENCHANTED_LAPIS_LAZULI;32",
-      "C2": "ENCHANTED_LAPIS_LAZULI;32",
-      "A3": "",
-      "B3": "ENCHANTED_LAPIS_LAZULI;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Lapis_Lazuli_Block"
-    ]
-  },
-  "ENCHANTED_LAVA_BUCKET": {
-    "name": "§5Enchanted Lava Bucket",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "ENCHANTED_IRON;1",
-      "B2": "ENCHANTED_COAL_BLOCK;2",
-      "C2": "ENCHANTED_IRON;1",
-      "A3": "",
-      "B3": "ENCHANTED_IRON;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Lava_Bucket"
     ]
   },
   "ENCHANTED_LUSH_BERBERIS": {
@@ -13455,23 +13077,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Raw_Chicken"
     ]
   },
-  "ENCHANTED_RAW_FISH": {
-    "name": "§aEnchanted Raw Cod",
-    "recipe": {
-      "A1": "",
-      "B1": "RAW_FISH;32",
-      "C1": "",
-      "A2": "RAW_FISH;32",
-      "B2": "RAW_FISH;32",
-      "C2": "RAW_FISH;32",
-      "A3": "",
-      "B3": "RAW_FISH;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Raw_Cod"
-    ]
-  },
   "ENCHANTED_RAW_SALMON": {
     "name": "§aEnchanted Raw Salmon",
     "recipe": {
@@ -13572,23 +13177,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Rotten_Flesh"
-    ]
-  },
-  "ENCHANTED_SAND": {
-    "name": "§aEnchanted Sand",
-    "recipe": {
-      "A1": "",
-      "B1": "SAND;32",
-      "C1": "",
-      "A2": "SAND;32",
-      "B2": "SAND;32",
-      "C2": "SAND;32",
-      "A3": "",
-      "B3": "SAND;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Sand"
     ]
   },
   "ENCHANTED_SEEDS": {
@@ -13710,23 +13298,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Spider_Eye"
     ]
   },
-  "ENCHANTED_SPONGE": {
-    "name": "§aEnchanted Sponge",
-    "recipe": {
-      "A1": "",
-      "B1": "SPONGE;8",
-      "C1": "",
-      "A2": "SPONGE;8",
-      "B2": "SPONGE;8",
-      "C2": "SPONGE;8",
-      "A3": "",
-      "B3": "SPONGE;8",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Sponge"
-    ]
-  },
   "ENCHANTED_STRING": {
     "name": "§aEnchanted String",
     "recipe": {
@@ -13812,23 +13383,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Sulphur_Cube"
     ]
   },
-  "ENCHANTED_TIME_CLOCK": {
-    "name": "§6Enchanted Clock",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_GOLD_BLOCK;32",
-      "C1": "",
-      "A2": "HIGHLITE;32",
-      "B2": "ENCHANTED_REDSTONE_BLOCK;64",
-      "C2": "HIGHLITE;32",
-      "A3": "",
-      "B3": "ENCHANTED_GOLD_BLOCK;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clock"
-    ]
-  },
   "ENCHANTED_TITANIUM": {
     "name": "§5Enchanted Titanium",
     "recipe": {
@@ -13897,23 +13451,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Vampiric_Melon"
     ]
   },
-  "ENCHANTED_WET_SPONGE": {
-    "name": "§9Enchanted Wet Sponge",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_SPONGE;8",
-      "C1": "",
-      "A2": "ENCHANTED_SPONGE;8",
-      "B2": "ENCHANTED_SPONGE;8",
-      "C2": "ENCHANTED_SPONGE;8",
-      "A3": "",
-      "B3": "ENCHANTED_SPONGE;8",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Wet_Sponge"
-    ]
-  },
   "ENCHANTED_WHEAT": {
     "name": "§aEnchanted Wheat",
     "recipe": {
@@ -13978,6 +13515,22 @@
       "A3": "OBSIDIAN;1",
       "B3": "OBSIDIAN;1",
       "C3": "OBSIDIAN;1"
+    },
+    "wiki": []
+  },
+  "ENCHANTMENT_TABLE:1": {
+    "name": "§fEnchantment Table",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;256",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": []
   },
@@ -14648,6 +14201,24 @@
       "https://hypixelskyblock.minecraft.wiki/w/Experience_Bottle"
     ]
   },
+  "EXP_BOTTLE:1": {
+    "name": "§fExperience Bottle",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;30",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Experience_Bottle"
+    ]
+  },
   "EXPERIENCE": {
     "name": "§fEnchanted Book",
     "recipe": {
@@ -14664,23 +14235,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Experience"
-    ]
-  },
-  "EXPERIENCE_ARTIFACT": {
-    "name": "§5Experience Artifact",
-    "recipe": {
-      "A1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "C1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "A2": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B2": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "C2": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Experience_Artifact"
     ]
   },
   "EXPERIMENTATION_TABLE": {
@@ -15964,23 +15518,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Firework_Rocket"
-    ]
-  },
-  "FISH_BAIT": {
-    "name": "§fFish Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "RAW_FISH:1;1",
-      "B2": "RAW_FISH;1",
-      "C2": "",
-      "A3": "RAW_FISH;1",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fish_Bait"
     ]
   },
   "FISH_HAT": {
@@ -17837,7 +17374,7 @@
     ]
   },
   "GENERATOR_UPGRADE_STONE_FISHING_12:1": {
-    "name": "§6Fishing Minion XII Upgrade Stone",
+    "name": "§6Cod Minion XII Upgrade Stone",
     "recipe": {
       "A1": "ENCHANTED_COOKED_FISH;16",
       "B1": "SKYBLOCK_COIN;2000000",
@@ -17870,24 +17407,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Jungle_Minion_XII_Upgrade_Stone"
-    ]
-  },
-  "GENERATOR_UPGRADE_STONE_LILY_PAD_12:1": {
-    "name": "§6Lily Pad Minion XII Upgrade Stone",
-    "recipe": {
-      "A1": "LOTUS_DIAMOND;1",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Lily_Pad_Minion_XII_Upgrade_Stone"
     ]
   },
   "GENERATOR_UPGRADE_STONE_OAK_12:1": {
@@ -17943,6 +17462,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Spruce_Minion_XII_Upgrade_Stone"
     ]
+  },
+  "GENERATOR_UPGRADE_STONE_SVEN_12": {
+    "name": "§6Sven Minion XII Upgrade Stone",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;2000000",
+      "B1": "GOLDEN_TOOTH;64",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "GENERATOR_UPGRADE_STONE_TARANTULA_12": {
     "name": "§6Tarantula Minion XII Upgrade Stone",
@@ -18217,6 +17752,22 @@
       "https://hypixelskyblock.minecraft.wiki/w/Ghoul_Buster"
     ]
   },
+  "GIANT_ANDESITE_CHUNK:1": {
+    "name": "§6Giant Andesite Chunk",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;5000000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "GIANT_CLEAVER:1": {
     "name": "§6Giant Cleaver",
     "recipe": {
@@ -18234,6 +17785,38 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Giant_Cleaver"
     ]
+  },
+  "GIANT_COPPER_ENGINE:1": {
+    "name": "§6Giant Copper Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;16.0",
+      "B1": "ENCHANTED_COPPER_INGOT;32.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "GIANT_DOLPHIN_CHARM:1": {
+    "name": "§6Giant Dolphin Charm",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;100000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "GIANT_FROG_TREAT:1": {
     "name": "§6Giant Frog Treat",
@@ -18270,6 +17853,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Giant_Honey_Dipper"
     ]
+  },
+  "GIANT_IRON_ENGINE:1": {
+    "name": "§6Giant Iron Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;16.0",
+      "B1": "ENCHANTED_IRON;32.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "GIANT_PIG_EAR": {
     "name": "§6Giant Pig's Ear",
@@ -19327,10 +18926,10 @@
     },
     "wiki": []
   },
-  "GOLD_INGOT:2": {
+  "GOLD_INGOT:1": {
     "name": "§fGold Ingot",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;12",
+      "A1": "SKYBLOCK_COIN;6",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -19339,7 +18938,7 @@
       "A3": "",
       "B3": "",
       "C3": "",
-      "count": 2
+      "count": 1
     },
     "wiki": []
   },
@@ -19423,22 +19022,6 @@
       "A3": "",
       "B3": "STICK;1",
       "C3": ""
-    },
-    "wiki": []
-  },
-  "GOLD_PICKAXE:1": {
-    "name": "§fGolden Pickaxe",
-    "recipe": {
-      "A1": "GOLD_INGOT;3",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
     },
     "wiki": []
   },
@@ -19606,6 +19189,22 @@
       "C3": "GOLD_BLOCK;1"
     }
   },
+  "GOLDEN_APPLE:1": {
+    "name": "§fGolden Apple",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;50",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "GOLDEN_BOUNTY:1": {
     "name": "§6Golden Bounty",
     "recipe": {
@@ -19710,90 +19309,71 @@
       "https://hypixelskyblock.minecraft.wiki/w/Golden_Tooth"
     ]
   },
-  "GOLEM_ARMOR_BOOTS": {
-    "name": "§9Golem Armor Boots",
+  "GOLEM": {
+    "name": "§7[Lvl {LVL}] §fIron Golem",
     "recipe": {
-      "A1": "ENCHANTED_IRON;10",
-      "B1": "",
-      "C1": "ENCHANTED_IRON;10",
-      "A2": "ENCHANTED_IRON;10",
-      "B2": "",
-      "C2": "ENCHANTED_IRON;10",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Boots"
-    ]
-  },
-  "GOLEM_ARMOR_CHESTPLATE": {
-    "name": "§9Golem Armor Chestplate",
-    "recipe": {
-      "A1": "ENCHANTED_IRON;10",
-      "B1": "",
-      "C1": "ENCHANTED_IRON;10",
-      "A2": "ENCHANTED_IRON;10",
-      "B2": "ENCHANTED_IRON;10",
-      "C2": "ENCHANTED_IRON;10",
-      "A3": "ENCHANTED_IRON;10",
-      "B3": "ENCHANTED_IRON;10",
-      "C3": "ENCHANTED_IRON;10"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Chestplate"
-    ]
-  },
-  "GOLEM_ARMOR_HELMET": {
-    "name": "§9Golem Armor Helmet",
-    "recipe": {
-      "A1": "ENCHANTED_IRON;10",
-      "B1": "ENCHANTED_IRON;10",
-      "C1": "ENCHANTED_IRON;10",
-      "A2": "ENCHANTED_IRON;10",
-      "B2": "",
-      "C2": "ENCHANTED_IRON;10",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Helmet"
-    ]
-  },
-  "GOLEM_ARMOR_LEGGINGS": {
-    "name": "§9Golem Armor Leggings",
-    "recipe": {
-      "A1": "ENCHANTED_IRON;10",
-      "B1": "ENCHANTED_IRON;10",
-      "C1": "ENCHANTED_IRON;10",
-      "A2": "ENCHANTED_IRON;10",
-      "B2": "",
-      "C2": "ENCHANTED_IRON;10",
-      "A3": "ENCHANTED_IRON;10",
-      "B3": "",
-      "C3": "ENCHANTED_IRON;10"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Armor_Leggings"
-    ]
-  },
-  "GOLEM_SWORD": {
-    "name": "§9Golem Sword",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_IRON_BLOCK;1",
+      "A1": "GOLEMHEART_CHAMBER;1.0",
+      "B1": "IRON_INGOT;64",
       "C1": "",
       "A2": "",
-      "B2": "ENCHANTED_IRON_BLOCK;1",
+      "B2": "",
       "C2": "",
       "A3": "",
-      "B3": "STICK;1",
-      "C3": ""
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "GOLEM_HAT:1": {
+    "name": "§fGolem Hat",
+    "recipe": {
+      "A1": "GOLEMHEART;1.0",
+      "B1": "ENCHANTED_IRON;5.0",
+      "C1": "ENCHANTED_COPPER_INGOT;5.0",
+      "A2": "ENCHANTED_GOLD;5.0",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Golem_Sword"
+      "https://hypixelskyblock.minecraft.wiki/w/Golem_Hat"
     ]
+  },
+  "GOLEMHEART:1": {
+    "name": "§aReassembled Golemheart",
+    "recipe": {
+      "A1": "GOLEMHEART_CHAMBER;9.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "GORDIAN_KNOT:1": {
+    "name": "§9Gordian Knot",
+    "recipe": {
+      "A1": "TRADE_TOKEN;64.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "GRAND_EXP_BOTTLE": {
     "name": "§aGrand Experience Bottle",
@@ -20047,22 +19627,6 @@
       "B3": "",
       "C3": "",
       "count": 15
-    },
-    "wiki": []
-  },
-  "GRAVEL:2": {
-    "name": "§fGravel",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;12",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 2
     },
     "wiki": []
   },
@@ -20441,6 +20005,24 @@
       "https://hypixelskyblock.minecraft.wiki/w/Green_Thumb"
     ]
   },
+  "GROWTH": {
+    "name": "§5Enchanted Book",
+    "recipe": {
+      "A1": "ESSENCE_SAFARI;10000",
+      "B1": "HELIXIS;16",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Growth"
+    ]
+  },
   "GROWTH_BOOTS": {
     "name": "§9Boots of Growth",
     "recipe": {
@@ -20576,23 +20158,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Gyrokinetic_Wand"
-    ]
-  },
-  "HARD_GLASS": {
-    "name": "§fHard Glass",
-    "recipe": {
-      "A1": "COAL;1",
-      "B1": "COAL;1",
-      "C1": "COAL;1",
-      "A2": "COAL;1",
-      "B2": "ENCHANTED_SAND;1",
-      "C2": "COAL;1",
-      "A3": "COAL;1",
-      "B3": "COAL;1",
-      "C3": "COAL;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hard_Glass"
     ]
   },
   "HARD_STONE_GENERATOR_1": {
@@ -20800,74 +20365,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Hard_Stone_Minion"
     ]
   },
-  "HARDENED_DIAMOND_BOOTS": {
-    "name": "§9Hardened Diamond Boots",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "ENCHANTED_DIAMOND;1",
-      "B2": "",
-      "C2": "ENCHANTED_DIAMOND;1",
-      "A3": "ENCHANTED_DIAMOND;1",
-      "B3": "",
-      "C3": "ENCHANTED_DIAMOND;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Boots"
-    ]
-  },
-  "HARDENED_DIAMOND_CHESTPLATE": {
-    "name": "§9Hardened Diamond Chestplate",
-    "recipe": {
-      "A1": "ENCHANTED_DIAMOND;1",
-      "B1": "",
-      "C1": "ENCHANTED_DIAMOND;1",
-      "A2": "ENCHANTED_DIAMOND;1",
-      "B2": "ENCHANTED_DIAMOND;1",
-      "C2": "ENCHANTED_DIAMOND;1",
-      "A3": "ENCHANTED_DIAMOND;1",
-      "B3": "ENCHANTED_DIAMOND;1",
-      "C3": "ENCHANTED_DIAMOND;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Chestplate"
-    ]
-  },
-  "HARDENED_DIAMOND_HELMET": {
-    "name": "§9Hardened Diamond Helmet",
-    "recipe": {
-      "A1": "ENCHANTED_DIAMOND;1",
-      "B1": "ENCHANTED_DIAMOND;1",
-      "C1": "ENCHANTED_DIAMOND;1",
-      "A2": "ENCHANTED_DIAMOND;1",
-      "B2": "",
-      "C2": "ENCHANTED_DIAMOND;1",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Helmet"
-    ]
-  },
-  "HARDENED_DIAMOND_LEGGINGS": {
-    "name": "§9Hardened Diamond Leggings",
-    "recipe": {
-      "A1": "ENCHANTED_DIAMOND;1",
-      "B1": "ENCHANTED_DIAMOND;1",
-      "C1": "ENCHANTED_DIAMOND;1",
-      "A2": "ENCHANTED_DIAMOND;1",
-      "B2": "",
-      "C2": "ENCHANTED_DIAMOND;1",
-      "A3": "ENCHANTED_DIAMOND;1",
-      "B3": "",
-      "C3": "ENCHANTED_DIAMOND;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Diamond_Leggings"
-    ]
-  },
   "HARDENED_WOOD": {
     "name": "§aHardened Wood",
     "recipe": {
@@ -20904,23 +20401,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Harmonious_Surgery_Toolkit"
     ]
   },
-  "HASTE_ARTIFACT": {
-    "name": "§5Haste Artifact",
-    "recipe": {
-      "A1": "ENCHANTED_COBBLESTONE;32",
-      "B1": "ENCHANTED_COBBLESTONE;32",
-      "C1": "ENCHANTED_COBBLESTONE;32",
-      "A2": "ENCHANTED_COBBLESTONE;32",
-      "B2": "HASTE_RING;1",
-      "C2": "ENCHANTED_COBBLESTONE;32",
-      "A3": "ENCHANTED_COBBLESTONE;32",
-      "B3": "ENCHANTED_COBBLESTONE;32",
-      "C3": "ENCHANTED_COBBLESTONE;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Haste_Artifact"
-    ]
-  },
   "HASTE_BLOCK": {
     "name": "§aHaste Block",
     "recipe": {
@@ -20936,23 +20416,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Haste_Block"
-    ]
-  },
-  "HASTE_RING": {
-    "name": "§9Haste Ring",
-    "recipe": {
-      "A1": "ENCHANTED_COBBLESTONE;16",
-      "B1": "ENCHANTED_COBBLESTONE;16",
-      "C1": "ENCHANTED_COBBLESTONE;16",
-      "A2": "ENCHANTED_COBBLESTONE;16",
-      "B2": "",
-      "C2": "ENCHANTED_COBBLESTONE;16",
-      "A3": "ENCHANTED_COBBLESTONE;16",
-      "B3": "ENCHANTED_COBBLESTONE;16",
-      "C3": "ENCHANTED_COBBLESTONE;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Haste_Ring"
     ]
   },
   "HAY_BLOCK": {
@@ -20985,40 +20448,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Healing_Melon"
-    ]
-  },
-  "HEALING_RING": {
-    "name": "§aHealing Ring",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_WATER_LILY;1",
-      "C1": "",
-      "A2": "ENCHANTED_WATER_LILY;1",
-      "B2": "HEALING_TALISMAN;1",
-      "C2": "ENCHANTED_WATER_LILY;1",
-      "A3": "",
-      "B3": "ENCHANTED_WATER_LILY;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Healing_Ring"
-    ]
-  },
-  "HEALING_TALISMAN": {
-    "name": "§fHealing Talisman",
-    "recipe": {
-      "A1": "WATER_LILY;16",
-      "B1": "WATER_LILY;16",
-      "C1": "WATER_LILY;16",
-      "A2": "WATER_LILY;16",
-      "B2": "WATER_LILY;16",
-      "C2": "WATER_LILY;16",
-      "A3": "WATER_LILY;16",
-      "B3": "WATER_LILY;16",
-      "C3": "WATER_LILY;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Healing_Talisman"
     ]
   },
   "HEARTFIRE_DAGGER": {
@@ -21192,23 +20621,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Hedgehog_Pet"
-    ]
-  },
-  "HELMET_OF_THE_PACK": {
-    "name": "§5Helmet of the Pack",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;1",
-      "B1": "GOLDEN_TOOTH;1",
-      "C1": "GOLDEN_TOOTH;1",
-      "A2": "ENCHANTED_MUTTON;32",
-      "B2": "",
-      "C2": "ENCHANTED_MUTTON;32",
-      "A3": "ENCHANTED_MUTTON;32",
-      "B3": "",
-      "C3": "ENCHANTED_MUTTON;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Helmet_of_the_Pack"
     ]
   },
   "HEMOBOMB": {
@@ -21537,23 +20949,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Horseman%27s_Candle"
     ]
   },
-  "HOT_BAIT": {
-    "name": "§aHot Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "BLAZE_ASHES;1",
-      "B2": "MAGMA_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hot_Bait"
-    ]
-  },
   "HOT_CHOCOLATE": {
     "name": "§aHot Chocolate",
     "recipe": {
@@ -21587,23 +20982,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Hot_Potato_Book"
-    ]
-  },
-  "HOTSPOT_BAIT": {
-    "name": "§9Hotspot Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "ENCHANTED_PUFFERFISH;1",
-      "B2": "SCORCHED_CRAB_STICK;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hotspot_Bait"
     ]
   },
   "HOTSPOT_RADAR": {
@@ -21694,7 +21072,7 @@
     ]
   },
   "HUNTER_RING": {
-    "name": "§9Hunter Ring",
+    "name": "§9Ethologist Ring",
     "recipe": {
       "A1": "GOLDEN_TOOTH;32",
       "B1": "GOLDEN_TOOTH;32",
@@ -21711,7 +21089,7 @@
     ]
   },
   "HUNTER_TALISMAN": {
-    "name": "§aHunter Talisman",
+    "name": "§aEthologist Talisman",
     "recipe": {
       "A1": "GOLDEN_TOOTH;8",
       "B1": "GOLDEN_TOOTH;8",
@@ -21922,23 +21300,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Hyper_Cleaver"
     ]
   },
-  "HYPER_FURNACE": {
-    "name": "§aHyper Furnace",
-    "recipe": {
-      "A1": "ENCHANTED_COBBLESTONE;8",
-      "B1": "ENCHANTED_COBBLESTONE;8",
-      "C1": "ENCHANTED_COBBLESTONE;8",
-      "A2": "ENCHANTED_COBBLESTONE;8",
-      "B2": "ENCHANTED_COAL;8",
-      "C2": "ENCHANTED_COBBLESTONE;8",
-      "A3": "ENCHANTED_COBBLESTONE;8",
-      "B3": "ENCHANTED_COBBLESTONE;8",
-      "C3": "ENCHANTED_COBBLESTONE;8"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hyper_Furnace"
-    ]
-  },
   "HYPERGOLIC_GABAGOOL": {
     "name": "§6Hypergolic Gabagool",
     "recipe": {
@@ -21992,15 +21353,16 @@
   "ICE_BAIT": {
     "name": "§aIce Bait",
     "recipe": {
-      "A1": "",
+      "A1": "SKYBLOCK_COIN;12",
       "B1": "",
       "C1": "",
-      "A2": "ICE;1",
-      "B2": "RAW_FISH;1",
+      "A2": "",
+      "B2": "",
       "C2": "",
       "A3": "",
       "B3": "",
-      "C3": ""
+      "C3": "",
+      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Ice_Bait"
@@ -23030,6 +22392,22 @@
     },
     "wiki": []
   },
+  "INK_SACK-4:1": {
+    "name": "§fLapis Lazuli",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;1.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "INK_SACK-5": {
     "name": "§fPurple Dye",
     "recipe": {
@@ -23488,6 +22866,22 @@
     },
     "wiki": []
   },
+  "IRON_INGOT:1": {
+    "name": "§fIron Ingot",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;5",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "IRON_INGOT:20": {
     "name": "§fIron Ingot",
     "recipe": {
@@ -23501,22 +22895,6 @@
       "B3": "",
       "C3": "",
       "count": 20
-    },
-    "wiki": []
-  },
-  "IRON_INGOT:4": {
-    "name": "§fIron Ingot",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;22",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 4
     },
     "wiki": []
   },
@@ -23548,6 +22926,22 @@
       "A3": "",
       "B3": "STICK;1",
       "C3": ""
+    },
+    "wiki": []
+  },
+  "IRON_PICKAXE:1": {
+    "name": "§fIron Pickaxe",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;25",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": []
   },
@@ -24860,7 +24254,7 @@
     ]
   },
   "LANTERN:1": {
-    "name": "§fDwarven Lantern",
+    "name": "§fGolemheart Lantern",
     "recipe": {
       "A1": "SKYBLOCK_COIN;10000",
       "B1": "",
@@ -25097,23 +24491,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Lapis_Minion"
     ]
   },
-  "LAPIS_PICKAXE": {
-    "name": "§aLapis Pickaxe",
-    "recipe": {
-      "A1": "INK_SACK:4;64",
-      "B1": "INK_SACK:4;64",
-      "C1": "INK_SACK:4;64",
-      "A2": "INK_SACK:4;64",
-      "B2": "IRON_PICKAXE;1",
-      "C2": "INK_SACK:4;64",
-      "A3": "INK_SACK:4;64",
-      "B3": "INK_SACK:4;64",
-      "C3": "INK_SACK:4;64"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Lapis_Pickaxe"
-    ]
-  },
   "LARGE_AGRONOMY_SACK": {
     "name": "§5Large Agronomy Sack",
     "recipe": {
@@ -25130,6 +24507,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Large_Agronomy_Sack"
     ]
+  },
+  "LARGE_ANDESITE_CHUNK:1": {
+    "name": "§5Large Andesite Chunk",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;500000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "LARGE_CANDY_SACK": {
     "name": "§5Spooky Sack",
@@ -25164,6 +24557,38 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Large_Combat_Sack"
     ]
+  },
+  "LARGE_COPPER_ENGINE:1": {
+    "name": "§5Large Copper Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;8.0",
+      "B1": "ENCHANTED_COPPER_INGOT;16.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "LARGE_DOLPHIN_CHARM:1": {
+    "name": "§5Large Dolphin Charm",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;50000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "LARGE_DRAGON_SACK": {
     "name": "§5Large Dragon Sack",
@@ -25287,22 +24712,21 @@
       "https://hypixelskyblock.minecraft.wiki/w/Large_Husbandry_Sack"
     ]
   },
-  "LARGE_MINING_SACK": {
-    "name": "§5Large Mining Sack",
+  "LARGE_IRON_ENGINE:1": {
+    "name": "§5Large Iron Engine",
     "recipe": {
-      "A1": "ENCHANTED_COAL;8",
-      "B1": "ENCHANTED_COAL;8",
-      "C1": "ENCHANTED_COAL;8",
-      "A2": "ENCHANTED_COAL;8",
-      "B2": "MEDIUM_MINING_SACK;1",
-      "C2": "ENCHANTED_COAL;8",
-      "A3": "ENCHANTED_COAL;8",
-      "B3": "ENCHANTED_COAL;8",
-      "C3": "ENCHANTED_COAL;8"
+      "A1": "GOLEMHEART;8.0",
+      "B1": "ENCHANTED_IRON;16.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Large_Mining_Sack"
-    ]
+    "wiki": []
   },
   "LARGE_NETHER_SACK": {
     "name": "§5Large Nether Sack",
@@ -25657,23 +25081,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Leech_Sword"
     ]
   },
-  "LEGEND_ROD": {
-    "name": "§5Rod of Legends",
-    "recipe": {
-      "A1": "ENCHANTED_WATER_LILY;16",
-      "B1": "ENCHANTED_WATER_LILY;16",
-      "C1": "ENCHANTED_WATER_LILY;16",
-      "A2": "ENCHANTED_WATER_LILY;16",
-      "B2": "CHAMP_ROD;1",
-      "C2": "ENCHANTED_WATER_LILY;16",
-      "A3": "ENCHANTED_WATER_LILY;16",
-      "B3": "ENCHANTED_WATER_LILY;16",
-      "C3": "ENCHANTED_WATER_LILY;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Rod_of_Legends"
-    ]
-  },
   "LEGGINGS_OF_THE_COVEN": {
     "name": "§6Leggings of the Coven",
     "recipe": {
@@ -25689,23 +25096,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Leggings_of_the_Coven"
-    ]
-  },
-  "LEGGINGS_OF_THE_PACK": {
-    "name": "§5Leggings of the Pack",
-    "recipe": {
-      "A1": "ENCHANTED_MUTTON;32",
-      "B1": "GOLDEN_TOOTH;1",
-      "C1": "ENCHANTED_MUTTON;32",
-      "A2": "ENCHANTED_MUTTON;32",
-      "B2": "",
-      "C2": "ENCHANTED_MUTTON;32",
-      "A3": "ENCHANTED_MUTTON;32",
-      "B3": "",
-      "C3": "ENCHANTED_MUTTON;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Leggings_of_the_Pack"
     ]
   },
   "LESSER_ORB_OF_HEALING": {
@@ -25790,23 +25180,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Life_Steal"
-    ]
-  },
-  "LIGHT_BAIT": {
-    "name": "§fLight Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "PRISMARINE_CRYSTALS;2",
-      "B2": "RAW_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Light_Bait"
     ]
   },
   "LION": {
@@ -26798,40 +26171,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Magma_Rod"
     ]
   },
-  "MAGNETIC_TALISMAN": {
-    "name": "§aMagnetic Talisman",
-    "recipe": {
-      "A1": "",
-      "B1": "EMERALD;32",
-      "C1": "",
-      "A2": "EMERALD;32",
-      "B2": "REDSTONE;32",
-      "C2": "EMERALD;32",
-      "A3": "",
-      "B3": "EMERALD;32",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Magnetic_Talisman"
-    ]
-  },
-  "MANA_FLUX_POWER_ORB": {
-    "name": "§9Mana Flux Power Orb",
-    "recipe": {
-      "A1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B1": "GOLDEN_TOOTH;8",
-      "C1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "A2": "GOLDEN_TOOTH;8",
-      "B2": "RADIANT_POWER_ORB;1",
-      "C2": "GOLDEN_TOOTH;8",
-      "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B3": "GOLDEN_TOOTH;8",
-      "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mana_Flux_Power_Orb"
-    ]
-  },
   "MAP": {
     "name": "§fMap",
     "recipe": {
@@ -26864,6 +26203,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Marsh_Spore_Soup"
     ]
+  },
+  "MASSIVE_DOLPHIN_CHARM:1": {
+    "name": "§dMassive Dolphin Charm",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;250000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "MASTER_SKULL_TIER_2": {
     "name": "§fMaster Skull - Tier 2",
@@ -26985,74 +26340,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Master%27s_Thesis"
     ]
   },
-  "MASTIFF_BOOTS": {
-    "name": "§5Mastiff Boots",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;1",
-      "B1": "ENCHANTED_DIAMOND;16",
-      "C1": "GOLDEN_TOOTH;1",
-      "A2": "ENCHANTED_DIAMOND;16",
-      "B2": "GROWTH_BOOTS;1",
-      "C2": "ENCHANTED_DIAMOND;16",
-      "A3": "GOLDEN_TOOTH;1",
-      "B3": "ENCHANTED_DIAMOND;16",
-      "C3": "GOLDEN_TOOTH;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mastiff_Boots"
-    ]
-  },
-  "MASTIFF_CHESTPLATE": {
-    "name": "§5Mastiff Chestplate",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;1",
-      "B1": "ENCHANTED_GOLD;16",
-      "C1": "GOLDEN_TOOTH;1",
-      "A2": "ENCHANTED_GOLD;16",
-      "B2": "GROWTH_CHESTPLATE;1",
-      "C2": "ENCHANTED_GOLD;16",
-      "A3": "GOLDEN_TOOTH;1",
-      "B3": "ENCHANTED_GOLD;16",
-      "C3": "GOLDEN_TOOTH;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mastiff_Chestplate"
-    ]
-  },
-  "MASTIFF_HELMET": {
-    "name": "§5Mastiff Crown",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;1",
-      "B1": "ENCHANTED_GOLD;16",
-      "C1": "GOLDEN_TOOTH;1",
-      "A2": "ENCHANTED_GOLD;16",
-      "B2": "GROWTH_HELMET;1",
-      "C2": "ENCHANTED_GOLD;16",
-      "A3": "GOLDEN_TOOTH;1",
-      "B3": "ENCHANTED_GOLD;16",
-      "C3": "GOLDEN_TOOTH;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mastiff_Crown"
-    ]
-  },
-  "MASTIFF_LEGGINGS": {
-    "name": "§5Mastiff Leggings",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;1",
-      "B1": "ENCHANTED_DIAMOND;16",
-      "C1": "GOLDEN_TOOTH;1",
-      "A2": "ENCHANTED_DIAMOND;16",
-      "B2": "GROWTH_LEGGINGS;1",
-      "C2": "ENCHANTED_DIAMOND;16",
-      "A3": "GOLDEN_TOOTH;1",
-      "B3": "ENCHANTED_DIAMOND;16",
-      "C3": "GOLDEN_TOOTH;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mastiff_Leggings"
-    ]
-  },
   "MATCH_STICKS": {
     "name": "§9Match-Sticks",
     "recipe": {
@@ -27140,6 +26427,22 @@
       "https://hypixelskyblock.minecraft.wiki/w/Medium_Agronomy_Sack"
     ]
   },
+  "MEDIUM_ANDESITE_CHUNK:1": {
+    "name": "§9Medium Andesite Chunk",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;50000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "MEDIUM_BACKPACK": {
     "name": "§9Medium Backpack",
     "recipe": {
@@ -27173,6 +26476,38 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Medium_Combat_Sack"
     ]
+  },
+  "MEDIUM_COPPER_ENGINE:1": {
+    "name": "§9Medium Copper Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;4.0",
+      "B1": "ENCHANTED_COPPER_INGOT;8.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "MEDIUM_DOLPHIN_CHARM:1": {
+    "name": "§9Medium Dolphin Charm",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;25000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "MEDIUM_DRAGON_SACK": {
     "name": "§9Medium Dragon Sack",
@@ -27277,6 +26612,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Medium_Husbandry_Sack"
     ]
+  },
+  "MEDIUM_IRON_ENGINE:1": {
+    "name": "§9Medium Iron Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;4.0",
+      "B1": "ENCHANTED_IRON;8.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "MEDIUM_MINING_SACK": {
     "name": "§9Medium Mining Sack",
@@ -27924,24 +27275,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Meteor_Chunk"
     ]
   },
-  "MINE_TALISMAN:1": {
-    "name": "§fMine Affinity Talisman",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;2500.0",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mine_Affinity_Talisman"
-    ]
-  },
   "MINECART": {
     "name": "§fMinecart",
     "recipe": {
@@ -27958,7 +27291,7 @@
     "wiki": []
   },
   "MINER_OUTFIT_BOOTS": {
-    "name": "§aProspecting Boots",
+    "name": "§fProspector Boots",
     "recipe": {
       "A1": "",
       "B1": "",
@@ -27975,7 +27308,7 @@
     ]
   },
   "MINER_OUTFIT_CHESTPLATE": {
-    "name": "§aProspecting Chestplate",
+    "name": "§fProspector Chestplate",
     "recipe": {
       "A1": "IRON_BLOCK;1",
       "B1": "",
@@ -27992,7 +27325,7 @@
     ]
   },
   "MINER_OUTFIT_HELMET": {
-    "name": "§aProspecting Helmet",
+    "name": "§fProspector Helmet",
     "recipe": {
       "A1": "IRON_BLOCK;1",
       "B1": "IRON_BLOCK;1",
@@ -28009,7 +27342,7 @@
     ]
   },
   "MINER_OUTFIT_LEGGINGS": {
-    "name": "§aProspecting Leggings",
+    "name": "§fProspector Leggings",
     "recipe": {
       "A1": "IRON_BLOCK;1",
       "B1": "IRON_BLOCK;1",
@@ -28111,7 +27444,7 @@
     ]
   },
   "MINING_1_PORTAL": {
-    "name": "§fPortal to the Gold Mine",
+    "name": "§fPortal to the Golemforge",
     "recipe": {
       "A1": "IRON_ORE;16",
       "B1": "IRON_ORE;16",
@@ -28125,23 +27458,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Gold_Mine"
-    ]
-  },
-  "MINING_1_TRAVEL_SCROLL": {
-    "name": "§9Travel Scroll to the Gold Mine",
-    "recipe": {
-      "A1": "ENCHANTED_IRON;16",
-      "B1": "ENCHANTED_IRON;16",
-      "C1": "ENCHANTED_IRON;16",
-      "A2": "ENCHANTED_GOLD;16",
-      "B2": "ENCHANTED_ENDER_PEARL;16",
-      "C2": "ENCHANTED_GOLD;16",
-      "A3": "ENCHANTED_GOLD;16",
-      "B3": "ENCHANTED_GOLD;16",
-      "C3": "ENCHANTED_GOLD;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Travel_Scroll_to_the_Gold_Mine"
     ]
   },
   "MINING_2_PORTAL": {
@@ -28232,25 +27548,8 @@
       "https://hypixelskyblock.minecraft.wiki/w/Minion_Storage_X-pender"
     ]
   },
-  "MINNOW_BAIT": {
-    "name": "§fMinnow Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "RAW_FISH;1",
-      "B2": "RAW_FISH;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Minnow_Bait"
-    ]
-  },
   "MINNOW_BAIT:1": {
-    "name": "§fMinnow Bait",
+    "name": "§fBasic Bait",
     "recipe": {
       "A1": "SKYBLOCK_COIN;15",
       "B1": "",
@@ -28642,24 +27941,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Moby%27s_Shears"
-    ]
-  },
-  "MOIL_LOG": {
-    "name": "§aMoil Log",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;50000",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Moil_Log"
     ]
   },
   "MOLTEN_POWDER": {
@@ -30498,7 +29779,7 @@
   "ONYX:1": {
     "name": "§fBlack Diamond",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;100",
+      "A1": "SKYBLOCK_COIN;100.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -30598,23 +29879,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Overdrive_Chip"
-    ]
-  },
-  "OVERFLUX_POWER_ORB": {
-    "name": "§5Overflux Power Orb",
-    "recipe": {
-      "A1": "GOLDEN_TOOTH;32",
-      "B1": "OVERFLUX_CAPACITOR;1",
-      "C1": "GOLDEN_TOOTH;32",
-      "A2": "ENCHANTED_REDSTONE_BLOCK;8",
-      "B2": "MANA_FLUX_POWER_ORB;1",
-      "C2": "ENCHANTED_REDSTONE_BLOCK;8",
-      "A3": "GOLDEN_TOOTH;32",
-      "B3": "ENCHANTED_REDSTONE_BLOCK;8",
-      "C3": "GOLDEN_TOOTH;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Overflux_Power_Orb"
     ]
   },
   "OWL": {
@@ -31892,10 +31156,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/A_Beginner%27s_Guide_to_Pesthunting"
     ]
   },
-  "PET_ITEM_ALL_SKILLS_BOOST_COMMON": {
+  "PET_ITEM_ALL_SKILLS_BOOST_COMMON:1": {
     "name": "§fAll Skills Exp Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;50000",
+      "A1": "SKYBLOCK_COIN;1000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -31910,10 +31174,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/All_Skills_Exp_Boost"
     ]
   },
-  "PET_ITEM_BIG_TEETH_COMMON": {
+  "PET_ITEM_BIG_TEETH_COMMON:1": {
     "name": "§fBig Teeth",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;750000",
+      "A1": "SKYBLOCK_COIN;100000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -31928,10 +31192,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Big_Teeth"
     ]
   },
-  "PET_ITEM_BUBBLEGUM": {
+  "PET_ITEM_BUBBLEGUM:1": {
     "name": "§9Bubblegum",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;5000000",
+      "A1": "SKYBLOCK_COIN;1000000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -31946,10 +31210,28 @@
       "https://hypixelskyblock.minecraft.wiki/w/Bubblegum"
     ]
   },
-  "PET_ITEM_COMBAT_SKILL_BOOST_COMMON": {
-    "name": "§fCombat Exp Boost",
+  "PET_ITEM_COMBAT_SKILL_BOOST_COMMON:1": {
+    "name": "§fCommon Combat Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;60000",
+      "A1": "SKYBLOCK_COIN;1000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+    ]
+  },
+  "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON:1": {
+    "name": "§aUncommon Combat Growth Boost",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;250000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -31981,10 +31263,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Exp_Share"
     ]
   },
-  "PET_ITEM_FARMING_SKILL_BOOST_COMMON": {
-    "name": "§fFarming Exp Boost",
+  "PET_ITEM_FARMING_SKILL_BOOST_COMMON:1": {
+    "name": "§fCommon Farming Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;60000",
+      "A1": "SKYBLOCK_COIN;1000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32000,7 +31282,7 @@
     ]
   },
   "PET_ITEM_FARMING_SKILL_BOOST_EPIC": {
-    "name": "§5Farming Exp Boost",
+    "name": "§5Epic Farming Growth Boost",
     "recipe": {
       "A1": "SKYBLOCK_COIN;1500000",
       "B1": "",
@@ -32017,28 +31299,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
     ]
   },
-  "PET_ITEM_FARMING_SKILL_BOOST_RARE": {
-    "name": "§9Farming Exp Boost",
+  "PET_ITEM_FISHING_SKILL_BOOST_COMMON:1": {
+    "name": "§fCommon Fishing Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;500000",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
-    ]
-  },
-  "PET_ITEM_FISHING_SKILL_BOOST_COMMON": {
-    "name": "§fFishing Exp Boost",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;60000",
+      "A1": "SKYBLOCK_COIN;1000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32053,10 +31317,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
     ]
   },
-  "PET_ITEM_FORAGING_SKILL_BOOST_COMMON": {
-    "name": "§fForaging Exp Boost",
+  "PET_ITEM_FORAGING_SKILL_BOOST_COMMON:1": {
+    "name": "§fCommon Foraging Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;60000",
+      "A1": "SKYBLOCK_COIN;1000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32071,28 +31335,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
     ]
   },
-  "PET_ITEM_HARDENED_SCALES_UNCOMMON": {
-    "name": "§aHardened Scales",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;1000000",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hardened_Scales"
-    ]
-  },
-  "PET_ITEM_IRON_CLAWS_COMMON": {
+  "PET_ITEM_IRON_CLAWS_COMMON:1": {
     "name": "§fIron Claws",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;750000",
+      "A1": "SKYBLOCK_COIN;100000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32107,10 +31353,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Iron_Claws"
     ]
   },
-  "PET_ITEM_MINING_SKILL_BOOST_COMMON": {
-    "name": "§fMining Exp Boost",
+  "PET_ITEM_MINING_SKILL_BOOST_COMMON:1": {
+    "name": "§fCommon Mining Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;60000",
+      "A1": "SKYBLOCK_COIN;1000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32125,10 +31371,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
     ]
   },
-  "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON": {
-    "name": "§aMining Exp Boost",
+  "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON:1": {
+    "name": "§aUncommon Mining Growth Boost",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;250000",
+      "A1": "SKYBLOCK_COIN;10000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32143,10 +31389,10 @@
       "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
     ]
   },
-  "PET_ITEM_SHARPENED_CLAWS_UNCOMMON": {
+  "PET_ITEM_SHARPENED_CLAWS_UNCOMMON:1": {
     "name": "§aSharpened Claws",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;1000000",
+      "A1": "SKYBLOCK_COIN;100000.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -32474,7 +31720,7 @@
     ]
   },
   "PIGMAN_SWORD": {
-    "name": "§6Pigman Sword",
+    "name": "§6Piglin Sword",
     "recipe": {
       "A1": "",
       "B1": "ENCHANTED_GRILLED_PORK;24",
@@ -32553,23 +31799,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Plasma_Bucket"
-    ]
-  },
-  "PLASMAFLUX_POWER_ORB": {
-    "name": "§6Plasmaflux Power Orb",
-    "recipe": {
-      "A1": "ENCHANTED_OBSIDIAN;64",
-      "B1": "PLASMA_NUCLEUS;1",
-      "C1": "ENCHANTED_OBSIDIAN;64",
-      "A2": "GOLDEN_TOOTH;24",
-      "B2": "OVERFLUX_POWER_ORB;1",
-      "C2": "GOLDEN_TOOTH;24",
-      "A3": "ENCHANTED_OBSIDIAN;64",
-      "B3": "GOLDEN_TOOTH;24",
-      "C3": "ENCHANTED_OBSIDIAN;64"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Plasmaflux_Power_Orb"
     ]
   },
   "PLUMBER_SPONGE": {
@@ -32657,40 +31886,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Polished_Pumpkin"
-    ]
-  },
-  "POND_ISLAND": {
-    "name": "§fPond Island",
-    "recipe": {
-      "A1": "WATER_BUCKET;1",
-      "B1": "WATER_BUCKET;1",
-      "C1": "WATER_BUCKET;1",
-      "A2": "SAND;5",
-      "B2": "SAND;5",
-      "C2": "SAND;5",
-      "A3": "PRISMARINE_CRYSTALS;20",
-      "B3": "PRISMARINE_CRYSTALS;20",
-      "C3": "PRISMARINE_CRYSTALS;20"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pond_Island"
-    ]
-  },
-  "POOCH_SWORD": {
-    "name": "§6Pooch Sword",
-    "recipe": {
-      "A1": "",
-      "B1": "GOLDEN_TOOTH;24",
-      "C1": "",
-      "A2": "",
-      "B2": "GOLDEN_TOOTH;24",
-      "C2": "",
-      "A3": "",
-      "B3": "SHAMAN_SWORD;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pooch_Sword"
     ]
   },
   "PORK:1": {
@@ -33394,23 +32589,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Prismarine_Necklace"
     ]
   },
-  "PRISMARINE_SINKER": {
-    "name": "§fPrismarine Sinker",
-    "recipe": {
-      "A1": "",
-      "B1": "WATER_LILY;16",
-      "C1": "",
-      "A2": "",
-      "B2": "PRISMARINE_CRYSTALS;8",
-      "C2": "",
-      "A3": "",
-      "B3": "PRISMARINE_SHARD;8",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Prismarine_Sinker"
-    ]
-  },
   "PRISMARINE-1": {
     "name": "§aPrismarine Bricks",
     "recipe": {
@@ -33523,24 +32701,6 @@
       "A3": "",
       "B3": "STICK;1",
       "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Promising_Pickaxe"
-    ]
-  },
-  "PROMISING_PICKAXE:1": {
-    "name": "§aPromising Pickaxe",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;35",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Promising_Pickaxe"
@@ -34621,23 +33781,6 @@
     },
     "wiki": []
   },
-  "RADIANT_POWER_ORB": {
-    "name": "§aRadiant Power Orb",
-    "recipe": {
-      "A1": "WOLF_TOOTH;2",
-      "B1": "WOLF_TOOTH;2",
-      "C1": "WOLF_TOOTH;2",
-      "A2": "WOLF_TOOTH;2",
-      "B2": "ENCHANTED_EMERALD;8",
-      "C2": "WOLF_TOOTH;2",
-      "A3": "WOLF_TOOTH;2",
-      "B3": "WOLF_TOOTH;2",
-      "C3": "WOLF_TOOTH;2"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Radiant_Power_Orb"
-    ]
-  },
   "RAGGEDY_SHARK_TOOTH_NECKLACE": {
     "name": "§fShark Tooth Talisman",
     "recipe": {
@@ -35459,10 +34602,10 @@
     },
     "wiki": []
   },
-  "REFINED_AMBER": {
+  "REFINED_AMBER:1": {
     "name": "§9Andesite Whetstone",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;1000000",
+      "A1": "TRADE_TOKEN;16.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -36361,6 +35504,24 @@
       "https://hypixelskyblock.minecraft.wiki/w/Potion_Affinity_Ring"
     ]
   },
+  "ROCK": {
+    "name": "§7[Lvl {LVL}] §fRock",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;500.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Rock_Pet"
+    ]
+  },
   "ROCK_PAPER_SHEARS": {
     "name": "§aRock Paper Shears",
     "recipe": {
@@ -36518,24 +35679,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Rookie_Hoe"
-    ]
-  },
-  "ROOKIE_PICKAXE:1": {
-    "name": "§fRookie Pickaxe",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;12",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Rookie_Pickaxe"
     ]
   },
   "ROSE_DRAGON": {
@@ -36749,6 +35892,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Rusty_Titanium_Pickaxe"
     ]
+  },
+  "RUSTYS_MINECART:1": {
+    "name": "§fRusty's Minecart",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;500",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "S_LOGO_CHESTPLATE": {
     "name": "§dW Logo",
@@ -37446,24 +36605,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Ring"
     ]
   },
-  "SCAVENGER_TALISMAN:1": {
-    "name": "§fScavenger Talisman",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;10000.0",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Scavenger_Talisman"
-    ]
-  },
   "SCORNCLAW_BREW": {
     "name": "§fScornclaw Brew",
     "recipe": {
@@ -37863,40 +37004,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Shady_Ring"
-    ]
-  },
-  "SHAMAN_SWORD": {
-    "name": "§5Shaman Sword",
-    "recipe": {
-      "A1": "",
-      "B1": "GOLDEN_TOOTH;2",
-      "C1": "",
-      "A2": "",
-      "B2": "ENCHANTED_IRON;8",
-      "C2": "",
-      "A3": "",
-      "B3": "ENCHANTED_BONE;4",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Shaman_Sword"
-    ]
-  },
-  "SHARK_BAIT": {
-    "name": "§aShark Bait",
-    "recipe": {
-      "A1": "SHARK_FIN;1",
-      "B1": "SHARK_FIN;1",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Shark_Bait"
     ]
   },
   "SHARK_SCALE_BOOTS": {
@@ -39502,6 +38609,54 @@
       "https://hypixelskyblock.minecraft.wiki/w/Sloth_Pet"
     ]
   },
+  "SMALL_ANDESITE_CHUNK:1": {
+    "name": "§aSmall Andesite Chunk",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;5000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "SMALL_COPPER_ENGINE:1": {
+    "name": "§aSmall Copper Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;2.0",
+      "B1": "COPPER_INGOT;256.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
+  "SMALL_DOLPHIN_CHARM:1": {
+    "name": "§aSmall Dolphin Charm",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;10000.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "SMALL_FROG_TREAT:1": {
     "name": "§aSmall Frog Treat",
     "recipe": {
@@ -39537,6 +38692,22 @@
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Small_Honey_Dipper"
     ]
+  },
+  "SMALL_IRON_ENGINE:1": {
+    "name": "§aSmall Iron Engine",
+    "recipe": {
+      "A1": "GOLEMHEART;2.0",
+      "B1": "IRON_INGOT;256.0",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
   },
   "SMALL_PIG_EAR": {
     "name": "§aSmall Pig's Ear",
@@ -40394,6 +39565,22 @@
       "https://hypixelskyblock.minecraft.wiki/w/Sowledge_Chip"
     ]
   },
+  "SPARE_WOOD_PICKAXE:1": {
+    "name": "§fSpare Wooden Pickaxe",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;0.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "SPECKLED_MELON": {
     "name": "§fGlistering Melon Slice",
     "recipe": {
@@ -40855,23 +40042,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Spider_Sword"
     ]
   },
-  "SPIKED_ATROCITY": {
-    "name": "§5Spiked Atrocity",
-    "recipe": {
-      "A1": "ENCHANTED_INK_SACK;32",
-      "B1": "SPIKED_BAIT;32",
-      "C1": "ENCHANTED_INK_SACK;32",
-      "A2": "SPIKED_BAIT;32",
-      "B2": "BAIT_RING;1",
-      "C2": "SPIKED_BAIT;32",
-      "A3": "ENCHANTED_INK_SACK;32",
-      "B3": "SPIKED_BAIT;32",
-      "C3": "ENCHANTED_INK_SACK;32"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Spiked_Atrocity"
-    ]
-  },
   "SPIKED_BAIT": {
     "name": "§fSpiked Bait",
     "recipe": {
@@ -40887,108 +40057,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Spiked_Bait"
-    ]
-  },
-  "SPONGE_BELT": {
-    "name": "§9Sponge Belt",
-    "recipe": {
-      "A1": "SPONGE;16",
-      "B1": "",
-      "C1": "SPONGE;16",
-      "A2": "SPONGE;16",
-      "B2": "",
-      "C2": "SPONGE;16",
-      "A3": "ENCHANTED_SPONGE;2",
-      "B3": "ENCHANTED_SPONGE;2",
-      "C3": "ENCHANTED_SPONGE;2"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Belt"
-    ]
-  },
-  "SPONGE_BOOTS": {
-    "name": "§5Sponge Boots",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "ENCHANTED_WET_SPONGE;1",
-      "B2": "",
-      "C2": "ENCHANTED_WET_SPONGE;1",
-      "A3": "ENCHANTED_WET_SPONGE;1",
-      "B3": "",
-      "C3": "ENCHANTED_WET_SPONGE;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Boots"
-    ]
-  },
-  "SPONGE_CHESTPLATE": {
-    "name": "§5Sponge Chestplate",
-    "recipe": {
-      "A1": "ENCHANTED_WET_SPONGE;1",
-      "B1": "",
-      "C1": "ENCHANTED_WET_SPONGE;1",
-      "A2": "ENCHANTED_WET_SPONGE;1",
-      "B2": "ENCHANTED_WET_SPONGE;1",
-      "C2": "ENCHANTED_WET_SPONGE;1",
-      "A3": "ENCHANTED_WET_SPONGE;1",
-      "B3": "ENCHANTED_WET_SPONGE;1",
-      "C3": "ENCHANTED_WET_SPONGE;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Chestplate"
-    ]
-  },
-  "SPONGE_HELMET": {
-    "name": "§5Sponge Helmet",
-    "recipe": {
-      "A1": "ENCHANTED_WET_SPONGE;1",
-      "B1": "ENCHANTED_WET_SPONGE;1",
-      "C1": "ENCHANTED_WET_SPONGE;1",
-      "A2": "ENCHANTED_WET_SPONGE;1",
-      "B2": "",
-      "C2": "ENCHANTED_WET_SPONGE;1",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Helmet"
-    ]
-  },
-  "SPONGE_LEGGINGS": {
-    "name": "§5Sponge Leggings",
-    "recipe": {
-      "A1": "ENCHANTED_WET_SPONGE;1",
-      "B1": "ENCHANTED_WET_SPONGE;1",
-      "C1": "ENCHANTED_WET_SPONGE;1",
-      "A2": "ENCHANTED_WET_SPONGE;1",
-      "B2": "",
-      "C2": "ENCHANTED_WET_SPONGE;1",
-      "A3": "ENCHANTED_WET_SPONGE;1",
-      "B3": "",
-      "C3": "ENCHANTED_WET_SPONGE;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Leggings"
-    ]
-  },
-  "SPONGE_SINKER": {
-    "name": "§fSponge Sinker",
-    "recipe": {
-      "A1": "",
-      "B1": "WATER_LILY;16",
-      "C1": "",
-      "A2": "",
-      "B2": "SPONGE;4",
-      "C2": "",
-      "A3": "",
-      "B3": "SPONGE;4",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sponge_Sinker"
     ]
   },
   "SPOOKY_BOOTS": {
@@ -43070,6 +42138,22 @@
     },
     "wiki": []
   },
+  "STICK:1": {
+    "name": "§fStick",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;1.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "STICK:32": {
     "name": "§fStick",
     "recipe": {
@@ -43214,6 +42298,22 @@
       "A3": "",
       "B3": "STICK;1",
       "C3": ""
+    },
+    "wiki": []
+  },
+  "STONE_PICKAXE:1": {
+    "name": "§fStone Pickaxe",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;15",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": []
   },
@@ -43367,10 +42467,10 @@
     },
     "wiki": []
   },
-  "STONE:2": {
+  "STONE:1": {
     "name": "§fStone",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;4",
+      "A1": "SKYBLOCK_COIN;2",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -43379,7 +42479,7 @@
       "A3": "",
       "B3": "",
       "C3": "",
-      "count": 2
+      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Stone"
@@ -43845,23 +42945,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Gunpowder"
-    ]
-  },
-  "SULPHURIC_COAL": {
-    "name": "§9Sulphuric Coal",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_COAL;4",
-      "C1": "",
-      "A2": "ENCHANTED_COAL;4",
-      "B2": "ENCHANTED_SULPHUR;1",
-      "C2": "ENCHANTED_COAL;4",
-      "A3": "",
-      "B3": "ENCHANTED_COAL;4",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Sulphuric_Coal"
     ]
   },
   "SUNFLOWER_GENERATOR_1": {
@@ -45426,15 +44509,16 @@
   "TITANIC_EXP_BOTTLE": {
     "name": "§9Titanic Experience Bottle",
     "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
+      "A1": "SKYBLOCK_COIN;712500",
+      "B1": "",
       "C1": "",
-      "A2": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B2": "GLASS_BOTTLE;1",
-      "C2": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "A3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "B3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1",
-      "C3": "ENCHANTED_LAPIS_LAZULI_BLOCK;1"
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Titanic_Experience_Bottle"
@@ -45473,10 +44557,10 @@
     },
     "wiki": []
   },
-  "TOIL_LOG": {
+  "TOIL_LOG:1": {
     "name": "§9Rotting Branch",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;1000000",
+      "A1": "TRADE_TOKEN;16.0",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -45503,22 +44587,6 @@
       "A3": "",
       "B3": "",
       "C3": ""
-    },
-    "wiki": []
-  },
-  "TORCH:32": {
-    "name": "§fTorch",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;16",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 32
     },
     "wiki": []
   },
@@ -47136,6 +46204,22 @@
     },
     "wiki": []
   },
+  "WATERMENS_ENCYCLOPEDIA:1": {
+    "name": "§9Watermen's Encyclopedia",
+    "recipe": {
+      "A1": "TRADE_TOKEN;16.0",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": []
+  },
   "WEAPON_RACK:1": {
     "name": "§aWeapon Rack",
     "recipe": {
@@ -47169,23 +46253,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Weather_Node"
-    ]
-  },
-  "WEATHER_STICK": {
-    "name": "§aWeather Wand",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_REDSTONE;1",
-      "C1": "",
-      "A2": "",
-      "B2": "ENCHANTED_REDSTONE;1",
-      "C2": "",
-      "A3": "",
-      "B3": "STICK;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Weather_Wand"
     ]
   },
   "WEB": {
@@ -48733,23 +47800,6 @@
       "C3": ""
     },
     "wiki": []
-  },
-  "WORM_BAIT": {
-    "name": "§aWorm Bait",
-    "recipe": {
-      "A1": "",
-      "B1": "",
-      "C1": "",
-      "A2": "WORM_MEMBRANE;1",
-      "B2": "CLAY_BALL;1",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Worm_Bait"
-    ]
   },
   "WYLD_BOOTS:1.0": {
     "name": "§aWyld Boots",
