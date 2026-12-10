@@ -1619,10 +1619,28 @@
       "https://hypixelskyblock.minecraft.wiki/w/Arrow_Swapper"
     ]
   },
+  "ARROW:1": {
+    "name": "§fFlint Arrow",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;5",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Arrows"
+    ]
+  },
   "ARROW:20": {
     "name": "§fFlint Arrow",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;200",
+      "A1": "SKYBLOCK_COIN;240",
       "B1": "",
       "C1": "",
       "A2": "",
@@ -3951,7 +3969,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Blade_Oil"
+    ]
   },
   "BLAZE_BELT": {
     "name": "§9Blaze Belt",
@@ -6827,70 +6847,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Ring_of_the_Century"
     ]
   },
-  "CHAINMAIL_BOOTS": {
-    "name": "§aChainmail Boots",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;9",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": []
-  },
-  "CHAINMAIL_CHESTPLATE": {
-    "name": "§aChainmail Chestplate",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;16",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": []
-  },
-  "CHAINMAIL_HELMET": {
-    "name": "§aChainmail Helmet",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;10",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": []
-  },
-  "CHAINMAIL_LEGGINGS": {
-    "name": "§aChainmail Leggings",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;14",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": []
-  },
   "CHALLENGE_ROD:1": {
     "name": "§aChallenging Rod",
     "recipe": {
@@ -7634,18 +7590,19 @@
       "https://hypixelskyblock.minecraft.wiki/w/Clay_Minion"
     ]
   },
-  "CLEAVER": {
+  "CLEAVER:1": {
     "name": "§aCleaver",
     "recipe": {
-      "A1": "GOLD_INGOT;1",
-      "B1": "GOLD_INGOT;1",
-      "C1": "GOLD_INGOT;1",
+      "A1": "SKYBLOCK_COIN;8000",
+      "B1": "",
+      "C1": "",
       "A2": "",
-      "B2": "STICK;1",
-      "C2": "GOLD_INGOT;1",
+      "B2": "",
+      "C2": "",
       "A3": "",
-      "B3": "STICK;1",
-      "C3": ""
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Cleaver"
@@ -8613,7 +8570,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Golem_Pet"
+    ]
   },
   "COPPER_INGOT:1": {
     "name": "§fCopper Ingot",
@@ -8629,7 +8588,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Ingot"
+    ]
   },
   "COPPER_PICKAXE:1": {
     "name": "§fCopper Pickaxe",
@@ -8645,7 +8606,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Pickaxe"
+    ]
   },
   "COPPER_RING:1": {
     "name": "§aBrass Ring",
@@ -11528,23 +11491,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Emerald_Artifact"
     ]
   },
-  "EMERALD_BLADE": {
-    "name": "§5Emerald Blade",
-    "recipe": {
-      "A1": "",
-      "B1": "ENCHANTED_EMERALD_BLOCK;1",
-      "C1": "",
-      "A2": "",
-      "B2": "ENCHANTED_EMERALD_BLOCK;1",
-      "C2": "",
-      "A3": "",
-      "B3": "STICK;1",
-      "C3": ""
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Emerald_Blade"
-    ]
-  },
   "EMERALD_BLOCK": {
     "name": "§fBlock of Emerald",
     "recipe": {
@@ -14425,24 +14371,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Flower_Pot"
-    ]
-  },
-  "FANCY_SWORD": {
-    "name": "§fFancy Sword",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;80",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 1
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fancy_Sword"
     ]
   },
   "FANCY_TUXEDO_BOOTS": {
@@ -17477,7 +17405,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Sven_Minion_XII_Upgrade_Stone"
+    ]
   },
   "GENERATOR_UPGRADE_STONE_TARANTULA_12": {
     "name": "§6Tarantula Minion XII Upgrade Stone",
@@ -17766,7 +17696,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Giant_Andesite_Chunk"
+    ]
   },
   "GIANT_CLEAVER:1": {
     "name": "§6Giant Cleaver",
@@ -17800,7 +17732,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Giant_Copper_Engine"
+    ]
   },
   "GIANT_DOLPHIN_CHARM:1": {
     "name": "§6Giant Dolphin Charm",
@@ -17816,7 +17750,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Giant_Dolphin_Charm"
+    ]
   },
   "GIANT_FROG_TREAT:1": {
     "name": "§6Giant Frog Treat",
@@ -17868,7 +17804,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Giant_Iron_Engine"
+    ]
   },
   "GIANT_PIG_EAR": {
     "name": "§6Giant Pig's Ear",
@@ -18523,16 +18461,15 @@
   "GOLD_BOOTS": {
     "name": "§fGolden Boots",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;9",
+      "A1": "GOLD_INGOT;1",
       "B1": "",
-      "C1": "",
-      "A2": "",
+      "C1": "GOLD_INGOT;1",
+      "A2": "GOLD_INGOT;1",
       "B2": "",
-      "C2": "",
+      "C2": "GOLD_INGOT;1",
       "A3": "",
       "B3": "",
-      "C3": "",
-      "count": 1
+      "C3": ""
     },
     "wiki": []
   },
@@ -18809,6 +18746,24 @@
       "https://hypixelskyblock.minecraft.wiki/w/Gold_Gift_Talisman"
     ]
   },
+  "GOLD_GOLEM": {
+    "name": "§7[Lvl {LVL}] §cGold Golem",
+    "recipe": {
+      "A1": "GOLEMHEART;undefined",
+      "B1": "GOLD_INGOT;64",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Gold_Golem_Pet"
+    ]
+  },
   "GOLD_HELMET": {
     "name": "§fGolden Helmet",
     "recipe": {
@@ -18942,35 +18897,18 @@
     },
     "wiki": []
   },
-  "GOLD_INGOT:20": {
-    "name": "§fGold Ingot",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;110",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 20
-    },
-    "wiki": []
-  },
   "GOLD_LEGGINGS": {
     "name": "§fGolden Leggings",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;14",
-      "B1": "",
-      "C1": "",
-      "A2": "",
+      "A1": "GOLD_INGOT;1",
+      "B1": "GOLD_INGOT;1",
+      "C1": "GOLD_INGOT;1",
+      "A2": "GOLD_INGOT;1",
       "B2": "",
-      "C2": "",
-      "A3": "",
+      "C2": "GOLD_INGOT;1",
+      "A3": "GOLD_INGOT;1",
       "B3": "",
-      "C3": "",
-      "count": 1
+      "C3": "GOLD_INGOT;1"
     },
     "wiki": []
   },
@@ -19323,7 +19261,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Iron_Golem_Pet"
+    ]
   },
   "GOLEM_HAT:1": {
     "name": "§fGolem Hat",
@@ -19357,7 +19297,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Reassembled_Golemheart"
+    ]
   },
   "GORDIAN_KNOT:1": {
     "name": "§9Gordian Knot",
@@ -19373,7 +19315,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Gordian_Knot"
+    ]
   },
   "GRAND_EXP_BOTTLE": {
     "name": "§aGrand Experience Bottle",
@@ -20026,12 +19970,12 @@
   "GROWTH_BOOTS": {
     "name": "§9Boots of Growth",
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG;64",
+      "A1": "ENCHANTED_DARK_OAK_LOG;16",
       "B1": "",
-      "C1": "ENCHANTED_DARK_OAK_LOG;64",
-      "A2": "ENCHANTED_DARK_OAK_LOG;64",
+      "C1": "ENCHANTED_DARK_OAK_LOG;16",
+      "A2": "ENCHANTED_DARK_OAK_LOG;16",
       "B2": "",
-      "C2": "ENCHANTED_DARK_OAK_LOG;64",
+      "C2": "ENCHANTED_DARK_OAK_LOG;16",
       "A3": "",
       "B3": "",
       "C3": ""
@@ -20043,15 +19987,15 @@
   "GROWTH_CHESTPLATE": {
     "name": "§9Chestplate of Growth",
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG;64",
+      "A1": "ENCHANTED_DARK_OAK_LOG;16",
       "B1": "",
-      "C1": "ENCHANTED_DARK_OAK_LOG;64",
-      "A2": "ENCHANTED_DARK_OAK_LOG;64",
-      "B2": "ENCHANTED_DARK_OAK_LOG;64",
-      "C2": "ENCHANTED_DARK_OAK_LOG;64",
-      "A3": "ENCHANTED_DARK_OAK_LOG;64",
-      "B3": "ENCHANTED_DARK_OAK_LOG;64",
-      "C3": "ENCHANTED_DARK_OAK_LOG;64"
+      "C1": "ENCHANTED_DARK_OAK_LOG;16",
+      "A2": "ENCHANTED_DARK_OAK_LOG;16",
+      "B2": "ENCHANTED_DARK_OAK_LOG;16",
+      "C2": "ENCHANTED_DARK_OAK_LOG;16",
+      "A3": "ENCHANTED_DARK_OAK_LOG;16",
+      "B3": "ENCHANTED_DARK_OAK_LOG;16",
+      "C3": "ENCHANTED_DARK_OAK_LOG;16"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Chestplate_of_Growth"
@@ -20060,12 +20004,12 @@
   "GROWTH_HELMET": {
     "name": "§9Helmet of Growth",
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG;64",
-      "B1": "ENCHANTED_DARK_OAK_LOG;64",
-      "C1": "ENCHANTED_DARK_OAK_LOG;64",
-      "A2": "ENCHANTED_DARK_OAK_LOG;64",
+      "A1": "ENCHANTED_DARK_OAK_LOG;16",
+      "B1": "ENCHANTED_DARK_OAK_LOG;16",
+      "C1": "ENCHANTED_DARK_OAK_LOG;16",
+      "A2": "ENCHANTED_DARK_OAK_LOG;16",
       "B2": "",
-      "C2": "ENCHANTED_DARK_OAK_LOG;64",
+      "C2": "ENCHANTED_DARK_OAK_LOG;16",
       "A3": "",
       "B3": "",
       "C3": ""
@@ -20077,15 +20021,15 @@
   "GROWTH_LEGGINGS": {
     "name": "§9Leggings of Growth",
     "recipe": {
-      "A1": "ENCHANTED_DARK_OAK_LOG;64",
-      "B1": "ENCHANTED_DARK_OAK_LOG;64",
-      "C1": "ENCHANTED_DARK_OAK_LOG;64",
-      "A2": "ENCHANTED_DARK_OAK_LOG;64",
+      "A1": "ENCHANTED_DARK_OAK_LOG;16",
+      "B1": "ENCHANTED_DARK_OAK_LOG;16",
+      "C1": "ENCHANTED_DARK_OAK_LOG;16",
+      "A2": "ENCHANTED_DARK_OAK_LOG;16",
       "B2": "",
-      "C2": "ENCHANTED_DARK_OAK_LOG;64",
-      "A3": "ENCHANTED_DARK_OAK_LOG;64",
+      "C2": "ENCHANTED_DARK_OAK_LOG;16",
+      "A3": "ENCHANTED_DARK_OAK_LOG;16",
       "B3": "",
-      "C3": "ENCHANTED_DARK_OAK_LOG;64"
+      "C3": "ENCHANTED_DARK_OAK_LOG;16"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Leggings_of_Growth"
@@ -22882,22 +22826,6 @@
     },
     "wiki": []
   },
-  "IRON_INGOT:20": {
-    "name": "§fIron Ingot",
-    "recipe": {
-      "A1": "SKYBLOCK_COIN;110",
-      "B1": "",
-      "C1": "",
-      "A2": "",
-      "B2": "",
-      "C2": "",
-      "A3": "",
-      "B3": "",
-      "C3": "",
-      "count": 20
-    },
-    "wiki": []
-  },
   "IRON_LEGGINGS": {
     "name": "§fIron Leggings",
     "recipe": {
@@ -24522,7 +24450,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Large_Andesite_Chunk"
+    ]
   },
   "LARGE_CANDY_SACK": {
     "name": "§5Spooky Sack",
@@ -24572,7 +24502,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Large_Copper_Engine"
+    ]
   },
   "LARGE_DOLPHIN_CHARM:1": {
     "name": "§5Large Dolphin Charm",
@@ -24588,7 +24520,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Large_Dolphin_Charm"
+    ]
   },
   "LARGE_DRAGON_SACK": {
     "name": "§5Large Dragon Sack",
@@ -24726,7 +24660,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Large_Iron_Engine"
+    ]
   },
   "LARGE_NETHER_SACK": {
     "name": "§5Large Nether Sack",
@@ -26218,7 +26154,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Massive_Dolphin_Charm"
+    ]
   },
   "MASTER_SKULL_TIER_2": {
     "name": "§fMaster Skull - Tier 2",
@@ -26441,7 +26379,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Medium_Andesite_Chunk"
+    ]
   },
   "MEDIUM_BACKPACK": {
     "name": "§9Medium Backpack",
@@ -26491,7 +26431,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Medium_Copper_Engine"
+    ]
   },
   "MEDIUM_DOLPHIN_CHARM:1": {
     "name": "§9Medium Dolphin Charm",
@@ -26507,7 +26449,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Medium_Dolphin_Charm"
+    ]
   },
   "MEDIUM_DRAGON_SACK": {
     "name": "§9Medium Dragon Sack",
@@ -26627,7 +26571,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Medium_Iron_Engine"
+    ]
   },
   "MEDIUM_MINING_SACK": {
     "name": "§9Medium Mining Sack",
@@ -27441,40 +27387,6 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Mineral_Talisman"
-    ]
-  },
-  "MINING_1_PORTAL": {
-    "name": "§fPortal to the Golemforge",
-    "recipe": {
-      "A1": "IRON_ORE;16",
-      "B1": "IRON_ORE;16",
-      "C1": "IRON_ORE;16",
-      "A2": "GOLD_ORE;16",
-      "B2": "ENCHANTED_ENDER_PEARL;16",
-      "C2": "GOLD_ORE;16",
-      "A3": "GOLD_ORE;16",
-      "B3": "GOLD_ORE;16",
-      "C3": "GOLD_ORE;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Gold_Mine"
-    ]
-  },
-  "MINING_2_PORTAL": {
-    "name": "§fPortal to the Deep Caverns",
-    "recipe": {
-      "A1": "REDSTONE_BLOCK;16",
-      "B1": "REDSTONE_BLOCK;16",
-      "C1": "REDSTONE_BLOCK;16",
-      "A2": "LAPIS_BLOCK;16",
-      "B2": "ENDER_PEARL;16",
-      "C2": "LAPIS_BLOCK;16",
-      "A3": "LAPIS_BLOCK;16",
-      "B3": "LAPIS_BLOCK;16",
-      "C3": "LAPIS_BLOCK;16"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Portal_to_the_Deep_Caverns"
     ]
   },
   "MINING_OFF_CAMERA": {
@@ -35907,7 +35819,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Rusty%27s_Minecart"
+    ]
   },
   "S_LOGO_CHESTPLATE": {
     "name": "§dW Logo",
@@ -38623,7 +38537,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Small_Andesite_Chunk"
+    ]
   },
   "SMALL_COPPER_ENGINE:1": {
     "name": "§aSmall Copper Engine",
@@ -38639,7 +38555,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Small_Copper_Engine"
+    ]
   },
   "SMALL_DOLPHIN_CHARM:1": {
     "name": "§aSmall Dolphin Charm",
@@ -38655,7 +38573,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Small_Dolphin_Charm"
+    ]
   },
   "SMALL_FROG_TREAT:1": {
     "name": "§aSmall Frog Treat",
@@ -38707,7 +38627,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Small_Iron_Engine"
+    ]
   },
   "SMALL_PIG_EAR": {
     "name": "§aSmall Pig's Ear",
@@ -39579,7 +39501,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Spare_Wooden_Pickaxe"
+    ]
   },
   "SPECKLED_MELON": {
     "name": "§fGlistering Melon Slice",
@@ -42203,18 +42127,19 @@
     },
     "wiki": []
   },
-  "STONE_BRIDGE": {
+  "STONE_BRIDGE:1": {
     "name": "§fStone Platform",
     "recipe": {
-      "A1": "SMOOTH_BRICK;8",
-      "B1": "SMOOTH_BRICK;8",
-      "C1": "SMOOTH_BRICK;8",
-      "A2": "SMOOTH_BRICK;8",
-      "B2": "EGG;1",
-      "C2": "SMOOTH_BRICK;8",
-      "A3": "SMOOTH_BRICK;8",
-      "B3": "SMOOTH_BRICK;8",
-      "C3": "SMOOTH_BRICK;8"
+      "A1": "SKYBLOCK_COIN;50",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Stone_Platform"
@@ -46218,7 +46143,9 @@
       "C3": "",
       "count": 1
     },
-    "wiki": []
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Watermen%27s_Encyclopedia"
+    ]
   },
   "WEAPON_RACK:1": {
     "name": "§aWeapon Rack",
