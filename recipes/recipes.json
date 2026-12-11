@@ -4385,23 +4385,6 @@
       "https://hypixelskyblock.minecraft.wiki/w/Blessed_Fruit"
     ]
   },
-  "BLOBFISH_HAT": {
-    "name": "§aBlobfish Hat",
-    "recipe": {
-      "A1": "WATER_LILY;1",
-      "B1": "WATER_LILY;1",
-      "C1": "WATER_LILY;1",
-      "A2": "WATER_LILY;1",
-      "B2": "CLAY_BALL;1",
-      "C2": "WATER_LILY;1",
-      "A3": "CLAY_BALL;1",
-      "B3": "CLAY_BALL;1",
-      "C3": "CLAY_BALL;1"
-    },
-    "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Blobfish_Hat"
-    ]
-  },
   "BLOCK_ZAPPER": {
     "name": "§5Block Zapper",
     "recipe": {
@@ -8553,7 +8536,25 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Artifact"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Artifact"
+    ]
+  },
+  "COPPER_GENERATOR_12": {
+    "name": "§9Copper Minion XII",
+    "recipe": {
+      "A1": "SKYBLOCK_COIN;2000000",
+      "B1": "ENCHANTED_COPPER_BLOCK;16",
+      "C1": "COPPER_GENERATOR_11;undefined",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Copper_Minion"
     ]
   },
   "COPPER_GOLEM": {
@@ -8625,7 +8626,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Ring"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Ring"
     ]
   },
   "COPPER_TALISMAN:1": {
@@ -8643,7 +8644,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Copper_Talisman"
+      "https://hypixelskyblock.minecraft.wiki/w/Brass_Talisman"
     ]
   },
   "CORRUPT_SOIL": {
@@ -12102,7 +12103,7 @@
       "C3": ""
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay_Block"
+      "https://hypixelskyblock.minecraft.wiki/w/Enchanted_Clay"
     ]
   },
   "ENCHANTED_CLOWNFISH": {
@@ -17316,7 +17317,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Minion_XII_Upgrade_Stone"
+      "https://hypixelskyblock.minecraft.wiki/w/Cod_Minion_XII_Upgrade_Stone"
     ]
   },
   "GENERATOR_UPGRADE_STONE_JUNGLE_12:1": {
@@ -21029,7 +21030,7 @@
       "C3": "GOLDEN_TOOTH;32"
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hunter_Ring"
+      "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Ring"
     ]
   },
   "HUNTER_TALISMAN": {
@@ -21046,7 +21047,7 @@
       "C3": "GOLDEN_TOOTH;8"
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Hunter_Talisman"
+      "https://hypixelskyblock.minecraft.wiki/w/Ethologist_Talisman"
     ]
   },
   "HUNTING_TOOLKIT:1": {
@@ -24184,10 +24185,10 @@
   "LANTERN:1": {
     "name": "§fGolemheart Lantern",
     "recipe": {
-      "A1": "SKYBLOCK_COIN;10000",
-      "B1": "",
-      "C1": "",
-      "A2": "",
+      "A1": "GOLEMHEART;3",
+      "B1": "COPPER_INGOT;64",
+      "C1": "IRON_INGOT;64",
+      "A2": "GOLD_INGOT;64",
       "B2": "",
       "C2": "",
       "A3": "",
@@ -27475,7 +27476,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Minnow_Bait"
+      "https://hypixelskyblock.minecraft.wiki/w/Basic_Bait"
     ]
   },
   "MIRRORED_BOW": {
@@ -31137,7 +31138,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_COMBAT_SKILL_BOOST_UNCOMMON:1": {
@@ -31155,7 +31156,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Combat_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Combat_Growth_Boost"
     ]
   },
   "PET_ITEM_EXP_SHARE": {
@@ -31190,7 +31191,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Farming_Growth_Boost"
     ]
   },
   "PET_ITEM_FARMING_SKILL_BOOST_EPIC": {
@@ -31208,7 +31209,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Farming_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Epic_Farming_Growth_Boost"
     ]
   },
   "PET_ITEM_FISHING_SKILL_BOOST_COMMON:1": {
@@ -31226,7 +31227,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Fishing_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Fishing_Growth_Boost"
     ]
   },
   "PET_ITEM_FORAGING_SKILL_BOOST_COMMON:1": {
@@ -31244,7 +31245,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Foraging_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Foraging_Growth_Boost"
     ]
   },
   "PET_ITEM_IRON_CLAWS_COMMON:1": {
@@ -31280,7 +31281,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Common_Mining_Growth_Boost"
     ]
   },
   "PET_ITEM_MINING_SKILL_BOOST_UNCOMMON:1": {
@@ -31298,7 +31299,7 @@
       "count": 1
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Mining_Exp_Boost"
+      "https://hypixelskyblock.minecraft.wiki/w/Uncommon_Mining_Growth_Boost"
     ]
   },
   "PET_ITEM_SHARPENED_CLAWS_UNCOMMON:1": {
@@ -31645,7 +31646,7 @@
       "C3": ""
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Pigman_Sword"
+      "https://hypixelskyblock.minecraft.wiki/w/Piglin_Sword"
     ]
   },
   "PISTON_BASE": {
@@ -44306,7 +44307,7 @@
       "C3": ""
     },
     "wiki": [
-      "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_Bottle"
+      "https://hypixelskyblock.minecraft.wiki/w/Empty_Thunder_in_a_Bottle"
     ]
   },
   "THUNDER_LEGGINGS": {
