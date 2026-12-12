@@ -22240,7 +22240,7 @@
     ]
   },
   "INFINITE_SPIRIT_LEAP:1": {
-    "name": "§5Infinileap",
+    "name": "§5InfiniLeap™",
     "recipe": {
       "A1": "ESSENCE_WITHER;25000",
       "B1": "",
@@ -22258,7 +22258,7 @@
     ]
   },
   "INFINITE_SUPERBOOM_TNT:1": {
-    "name": "§5Infinityboom TNT",
+    "name": "§5InfiniBoom™ TNT",
     "recipe": {
       "A1": "ESSENCE_UNDEAD;50000",
       "B1": "",
