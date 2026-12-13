@@ -35,10 +35,12 @@ for (const item of items) {
   }
 
   const itemData = await Bun.file(`../items/${item}`).json();
-  if (itemData.recipe) {
+  // Newer NEU items keep their crafting grid in `recipes` instead of the legacy `recipe` field.
+  const craftingRecipe = itemData.recipes?.find((recipe: { type: string }) => recipe?.type === "crafting");
+  if (itemData.recipe || craftingRecipe) {
     output[itemData.internalname as string] = {
       name: itemData.displayname.replace(/ยง./g, ""),
-      recipe: await formatRecipe(Object.values(itemData.recipe)),
+      recipe: await formatRecipe(itemData.recipe ? Object.values(itemData.recipe) : POSITIONS.map((position) => craftingRecipe[position])),
       wiki: itemData.info
     };
   }
