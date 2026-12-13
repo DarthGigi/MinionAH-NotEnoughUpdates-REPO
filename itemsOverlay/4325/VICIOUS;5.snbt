@@ -4,8 +4,9 @@
 			enchantments: {
 				vicious: 5
 			},
-			id: "VICIOUS;5"
-		}
+			id: "ENCHANTED_BOOK"
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:uncommon"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

@@ -4,7 +4,7 @@
 			enchantments: {
 				mana_steal: 2
 			},
-			id: "MANA_STEAL;2",
+			id: "ENCHANTED_BOOK",
 			originTag: "UNKNOWN"
 		},
 		"minecraft:tooltip_display": {
@@ -13,7 +13,8 @@
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:common"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

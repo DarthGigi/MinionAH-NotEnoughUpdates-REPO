@@ -4,7 +4,7 @@
 			enchantments: {
 				pristine: 5
 			},
-			id: "PRISTINE;5",
+			id: "ENCHANTED_BOOK",
 			originTag: "QUICK_CRAFTING"
 		},
 		"minecraft:tooltip_display": {
@@ -13,7 +13,8 @@
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:uncommon"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

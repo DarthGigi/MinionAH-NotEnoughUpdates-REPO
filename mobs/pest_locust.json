@@ -1,12 +1,13 @@
 {
   "entity": "ArmorStand",
+  "entitytype": "minecraft:armor_stand",
   "modifiers": [
     {
       "type": "invisible"
     },
     {
       "type": "equipment",
-      "helmet": "PEST_LOCUST_MONSTER"
+      "helmet": "LOCUST_CREATURE"
     }
   ]
 }

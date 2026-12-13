@@ -4,7 +4,7 @@
 			enchantments: {
 				turbo_mushrooms: 5
 			},
-			id: "TURBO_MUSHROOMS;5"
+			id: "ENCHANTED_BOOK"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
@@ -12,7 +12,8 @@
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:uncommon"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

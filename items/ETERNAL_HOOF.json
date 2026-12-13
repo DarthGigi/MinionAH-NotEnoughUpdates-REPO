@@ -1,11 +1,13 @@
 {
   "itemid": "minecraft:golden_horse_armor",
   "displayname": "§9Eternal Hoof",
-  "nbttag": "{ExtraAttributes:{id:\"ETERNAL_HOOF\"},HideFlags:254,ItemModel:\"minecraft:golden_horse_armor\",display:{Lore:[0:\"§7Gain §a2% §7chance to find Trick or\",1:\"§7Treat Chests.\",2:\"\",3:\"§8Works while in Accessory Bag!\",4:\"§9§lRARE ACCESSORY\"],Name:\"§9Eternal Hoof\"}}",
+  "nbttag": "{ExtraAttributes:{id:\"ETERNAL_HOOF\"},HideFlags:254,ItemModel:\"minecraft:golden_horse_armor\",display:{Lore:[0:\"§7Accessory Power: §6+8\",1:\"\",2:\"§7Find §a200% §7more §6Trick or Treat\",3:\"§6Chests §7during the §6Spooky Festival§7.\",4:\"\",5:\"§8Works while in Accessory Bag!\",6:\"§9§lRARE ACCESSORY\"],Name:\"§9Eternal Hoof\"}}",
   "damage": 0,
   "lore": [
-    "§7Gain §a2% §7chance to find Trick or",
-    "§7Treat Chests.",
+    "§7Accessory Power: §6+8",
+    "",
+    "§7Find §a200% §7more §6Trick or Treat",
+    "§6Chests §7during the §6Spooky Festival§7.",
     "",
     "§8Works while in Accessory Bag!",
     "§9§lRARE ACCESSORY"
@@ -13,7 +15,7 @@
   "internalname": "ETERNAL_HOOF",
   "clickcommand": "viewrecipe",
   "crafttext": "",
-  "modver": "Firmament 43.0.0+mc1.21.10",
+  "modver": "Firmament 44.3.0-dev+mc26.2+gb8c48d14",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Eternal_Hoof"

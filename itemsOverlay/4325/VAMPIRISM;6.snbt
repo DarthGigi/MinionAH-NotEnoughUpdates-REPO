@@ -4,14 +4,15 @@
 			enchantments: {
 				vampirism: 6
 			},
-			id: "VAMPIRISM;6"
+			id: "ENCHANTED_BOOK"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:rare"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

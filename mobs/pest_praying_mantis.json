@@ -1,12 +1,13 @@
 {
   "entity": "ArmorStand",
+  "entitytype": "minecraft:armor_stand",
   "modifiers": [
     {
       "type": "invisible"
     },
     {
       "type": "equipment",
-      "helmet": "PEST_PRAYING_MANTIS_MONSTER"
+      "helmet": "PRAYING_MANTIS_CREATURE"
     }
   ]
 }

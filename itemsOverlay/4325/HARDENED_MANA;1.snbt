@@ -5,14 +5,15 @@
 			enchantments: {
 				hardened_mana: 1
 			},
-			id: "HARDENED_MANA;1"
+			id: "ENCHANTED_BOOK"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:common"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

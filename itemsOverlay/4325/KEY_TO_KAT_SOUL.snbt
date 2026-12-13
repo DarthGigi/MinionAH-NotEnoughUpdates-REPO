@@ -3,13 +3,13 @@
 		"minecraft:custom_data": {
 			id: "KEY_TO_KAT_SOUL"
 		},
-		"minecraft:dyed_color": 10511680,
 		"minecraft:enchantment_glint_override": 1b,
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:rare"
 	},
 	count: 1,
 	id: "minecraft:gold_nugget",

@@ -4,8 +4,9 @@
 			enchantments: {
 				bane_of_arthropods: 7
 			},
-			id: "BANE_OF_ARTHROPODS;7"
-		}
+			id: "ENCHANTED_BOOK"
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:epic"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

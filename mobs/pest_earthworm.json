@@ -1,12 +1,13 @@
 {
   "entity": "ArmorStand",
+  "entitytype": "minecraft:armor_stand",
   "modifiers": [
     {
       "type": "invisible"
     },
     {
       "type": "equipment",
-      "helmet": "PEST_EARTHWORM_MONSTER"
+      "helmet": "EARTHWORM_CREATURE"
     }
   ]
 }

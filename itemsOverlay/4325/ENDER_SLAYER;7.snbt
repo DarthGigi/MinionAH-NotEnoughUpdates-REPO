@@ -4,14 +4,15 @@
 			enchantments: {
 				ender_slayer: 7
 			},
-			id: "ENDER_SLAYER;7"
+			id: "ENCHANTED_BOOK"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:epic"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

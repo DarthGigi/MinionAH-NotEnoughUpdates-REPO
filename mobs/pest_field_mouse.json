@@ -1,12 +1,13 @@
 {
   "entity": "ArmorStand",
+  "entitytype": "minecraft:armor_stand",
   "modifiers": [
     {
       "type": "invisible"
     },
     {
       "type": "equipment",
-      "helmet": "PEST_FIELD_MOUSE_MONSTER"
+      "helmet": "FIELD_MOUSE_CREATURE"
     }
   ]
 }

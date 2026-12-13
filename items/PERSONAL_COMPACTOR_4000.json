@@ -1,37 +1,29 @@
 {
   "itemid": "minecraft:dropper",
   "displayname": "§aPersonal Compactor 4000",
-  "nbttag": "{ExtraAttributes:{id:\"PERSONAL_COMPACTOR_4000\"},HideFlags:254,ItemModel:\"minecraft:dropper\",display:{Lore:[0:\"§7Automatically turns certain materials\",1:\"§7in your inventory into their\",2:\"§7enchanted form.\",3:\"\",4:\"§eRight-click to configure!\",5:\"\",6:\"§8Does not grant Carpentry XP!\",7:\"\",8:\"§8Works while in Accessory Bag!\",9:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aPersonal Compactor 4000\"},ench:[]}",
+  "nbttag": "{ExtraAttributes:{id:\"PERSONAL_COMPACTOR_4000\"},HideFlags:254,ItemModel:\"minecraft:dropper\",display:{Lore:[0:\"§8Legacy Item\",1:\"\",2:\"§7This legacy item no longer compacts\",3:\"§7materials. Use §e/reclaim §7to exchange\",4:\"§7it for §f6 §7Personal Skill Compactors.\",5:\"\",6:\"§cThis item can be reclaimed! Use\",7:\"§e/reclaim §cto take back what's\",8:\"§crightfully yours!\",9:\"\",10:\"§8§l* §8Co-op Soulbound §8§l*\",11:\"§a§lUNCOMMON ACCESSORY\"],Name:\"§aPersonal Compactor 4000\"},ench:[]}",
   "damage": 0,
   "lore": [
-    "§7Automatically turns certain materials",
-    "§7in your inventory into their",
-    "§7enchanted form.",
+    "§8Legacy Item",
     "",
-    "§eRight-click to configure!",
+    "§7This legacy item no longer compacts",
+    "§7materials. Use §e/reclaim §7to exchange",
+    "§7it for §f6 §7Personal Skill Compactors.",
     "",
-    "§8Does not grant Carpentry XP!",
+    "§cThis item can be reclaimed! Use",
+    "§e/reclaim §cto take back what's",
+    "§crightfully yours!",
     "",
-    "§8Works while in Accessory Bag!",
+    "§8§l* §8Co-op Soulbound §8§l*",
     "§a§lUNCOMMON ACCESSORY"
   ],
   "internalname": "PERSONAL_COMPACTOR_4000",
-  "clickcommand": "viewrecipe",
-  "crafttext": "Requires: Redstone Dust IX",
-  "modver": "Firmament 43.0.0+mc1.21.10",
+  "clickcommand": "",
+  "crafttext": "Requires: Redstone Dust VI",
+  "modver": "Firmament 44.2.0-dev+mc26.1.2+g02e85d46",
   "infoType": "WIKI_URL",
   "info": [
     "https://hypixelskyblock.minecraft.wiki/w/Personal_Compactor_4000"
   ],
-  "recipe": {
-    "A1": "ENCHANTED_REDSTONE:64",
-    "A2": "ENCHANTED_REDSTONE:64",
-    "A3": "ENCHANTED_REDSTONE:64",
-    "B1": "ENCHANTED_REDSTONE:64",
-    "B2": "",
-    "B3": "ENCHANTED_REDSTONE:64",
-    "C1": "ENCHANTED_REDSTONE:64",
-    "C2": "SUPER_COMPACTOR_3000:1",
-    "C3": "ENCHANTED_REDSTONE:64"
-  }
+  "recipes": []
 }

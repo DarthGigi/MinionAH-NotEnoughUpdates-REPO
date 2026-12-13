@@ -5,14 +5,15 @@
 			enchantments: {
 				mana_vampire: 4
 			},
-			id: "MANA_VAMPIRE;4"
+			id: "ENCHANTED_BOOK"
 		},
 		"minecraft:tooltip_display": {
 			hidden_components: [
 				"minecraft:stored_enchantments",
 				"minecraft:dyed_color"
 			]
-		}
+		},
+		"minecraft:tooltip_style": "hypixel_skyblock:common"
 	},
 	count: 1,
 	id: "minecraft:enchanted_book",

@@ -1,6 +1,12 @@
 {
-  "entity": "Zombie",
+  "entity": "Player",
+  "entitytype": "minecraft:player",
   "modifiers": [
+    {
+      "type": "playerdata",
+      "skin": "neurepo:mobs/key_guardian.png",
+      "parts": true
+    },
     {
       "type": "equipment",
       "hand": "BONE"
