@@ -3,27 +3,30 @@ import json
 import os
 import re
 import time
-from typing import Any
+from typing import Any, Optional
 from urllib.parse import quote
 
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util import Retry
 
+from constants import userAgentHeaders
+
 # Constants
 batchSize = 50
 itemsDirectory = "items"
 urlPrefix = "https://hypixelskyblock.minecraft.wiki/w/"
 apiUrl = "https://hypixelskyblock.minecraft.wiki/api.php"
-retiredUrlPrefix = "https://wiki.hypixel.net/"
 wikiUrlInfoType = "WIKI_URL"
 suffixesToRemove = [
     "(Monster)", "(NPC)", "(Rift NPC)", "(Boss)", "(Miniboss)", "(Sea Creature)", "(Animal)",
-    "(Mythological Creature)",
+    "(Mythological Creature)", "(Pest)",
 ]
 colourCodePattern = re.compile(r"§.")
 hoeTierPattern = re.compile(" Mk\\. I{1,3}$")
+minionLevelPattern = re.compile(r"Minion [IXVixv]+$")
 perfectArmorPattern = re.compile(r"Perfect (?:Helmet|Chestplate|Leggings|Boots) - Tier [A-Z]+")
+trophyPattern = re.compile("(?:[Ff](?:ish|rog)|Hopper|Jumper) (?:Diamond|Gold|Silver|Bronze)$")
 
 # Config
 recheckAllLinks = os.environ.get("SHOULD_RECHECK_ALL", "false") == "true"
@@ -32,8 +35,8 @@ recheckAllLinks = os.environ.get("SHOULD_RECHECK_ALL", "false") == "true"
 class ItemFile:
     name: str
     data: dict[str, Any]
-    candidate: dict[str, str | None]
-    page: dict[str, str | None]
+    candidate: dict[str, Optional[str]]
+    page: dict[str, Optional[str]]
 
     def __init__(self, path: str):
         self._path = path
@@ -57,9 +60,7 @@ class WikiLinkUpdater:
         allowed_methods={"GET", "POST"},
     )
     session.mount("https://", HTTPAdapter(max_retries=retries))
-    session.headers.update({
-        "user-agent": "NotEnoughUpdates-Repo-CI/1.0 (+https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO)",
-    })
+    session.headers.update(userAgentHeaders)
 
     attemptedLinks = {}
     modifiedCount = 0
@@ -69,19 +70,19 @@ class WikiLinkUpdater:
         self.files = [f for f in files if self.shouldProcess(f)]
 
     def shouldProcess(self, file: ItemFile) -> bool:
-        existingInfo = file.data.get("info", [])
-        if any(link.startswith(retiredUrlPrefix) for link in existingInfo):
-            return True
-
-        if file.name.startswith("ATTRIBUTE_"):
-            return False
-
         if "vanilla" in file.data:
             return False
 
         if file.data["itemid"] == "minecraft:potion":
             return False
 
+        if "FACTION_RABBIT" in file.data["internalname"]:
+            return False
+
+        if file.data["internalname"].startswith("ULTIMATE_WISDOM;"):
+            return False
+
+        existingInfo = file.data.get("info", [])
         validLinks = [
             link for link in existingInfo if link.startswith(urlPrefix)
         ]
@@ -92,11 +93,7 @@ class WikiLinkUpdater:
 
     def prepareWikiLinks(self) -> None:
         for file in self.files:
-            if "vanilla" in file.data:
-                continue
-
             formattedName = self.formatNameForSearch(file.data)
-
             file.candidates.append(formattedName)
 
     def fetchWikiLinks(self):
@@ -128,16 +125,8 @@ class WikiLinkUpdater:
                 done += batchSize
                 continue
 
-            try:
-                payload = response.json()
-                pages = payload["query"]["pages"]
-            except (ValueError, KeyError, TypeError) as error:
-                contentType = response.headers.get("content-type", "unknown")
-                print(f"\nFailed to parse wiki response ({contentType}): {error}")
-                done += batchSize
-                continue
-
-            for page in pages:
+            payload = response.json()
+            for page in payload["query"]["pages"]:
                 if page.get("missing"):
                     continue
 
@@ -183,20 +172,9 @@ class WikiLinkUpdater:
             if wikiLink:
                 infoLinks_auto.append(wikiLink)
 
-            originalInfo = file.data.get("info", [])
-            existingInfo = [
-                link for link in originalInfo if not link.startswith(retiredUrlPrefix)
-            ]
-
-            if existingInfo != originalInfo:
-                file.data["info"] = existingInfo
-                print(f"Removed retired official wiki links from {file.name}")
-                fileModified = True
+            existingInfo = file.data.get("info", [])
 
             if len(infoLinks_auto) < len(existingInfo):
-                if fileModified:
-                    self.modifiedCount += 1
-                    file.write()
                 continue
 
             if infoLinks_auto != existingInfo:
@@ -214,15 +192,15 @@ class WikiLinkUpdater:
 
     @classmethod
     def formatNameForSearch(cls, data: dict[str, Any]) -> str:
+        itemId = data["internalname"]
         name = cls.stripColor(data["displayname"])
         name = name.strip()
-        if "[Lvl {LVL}] " in name:
-            name = name.replace("[Lvl {LVL}] ", "") + " Pet"
-        name = cls.capitalizeWords(name)
+        if name.startswith("[Lvl "):
+            name = name.split("] ", 1)[1] + " Pet"
 
         for suffix in suffixesToRemove:
             if name.endswith(suffix):
-                name = name.removesuffix(suffix)
+                name = name.removesuffix(suffix).strip()
                 break
 
         if name == "Enchanted Book":
@@ -240,13 +218,17 @@ class WikiLinkUpdater:
             return "Gemstone"
 
         name = name.removeprefix("◆ ")
-        name = name.removeprefix("⚚ ")
+        name = name.removeprefix(" ")
 
         if " Balloon Hat " in name:
             return " ".join(name.split(" ")[1:])
 
-        if " Minion " in name or " Rune " in name:
+        if ("_GENERATOR_" in itemId and minionLevelPattern.search(name)) or " Rune " in name or trophyPattern.search(
+                name):
             return " ".join(name.split(" ")[:-1])
+
+        if name.endswith("Minion Xii Upgrade Stone"):
+            return name.replace(" Xii ", " XII ")
 
         if perfectArmorPattern.fullmatch(name):
             return "Perfect Armor"
@@ -258,11 +240,7 @@ class WikiLinkUpdater:
         return colourCodePattern.sub("", string)
 
     @staticmethod
-    def capitalizeWords(string: str) -> str:
-        return "".join(word.capitalize() for word in re.split(r"([ _-])", string) if word not in ["of", "the", "to"])
-
-    @staticmethod
-    def getUrl(page: str | None) -> str | None:
+    def getUrl(page: Optional[str]) -> Optional[str]:
         if not page:
             return None
         return urlPrefix + quote(page.replace(" ", "_"), safe='"#()+,/:')

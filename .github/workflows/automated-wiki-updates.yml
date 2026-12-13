@@ -9,30 +9,33 @@ on:
         required: false
         default: false
   schedule:
-    - cron: "0 2 * * *" # 2:00 AM UTC
+    - cron: '0 2 * * *'  # 2:00 AM UTC
 
 jobs:
   update-data:
     runs-on: ubuntu-latest
 
-    if: ${{ github.repository_id == '928022928' }}
+    if: ${{ github.repository_id == '247692460' || github.event_name == 'workflow_dispatch' }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: "3.14"
 
-      - name: Install requests library
-        run: python -m pip install requests
+      - name: Install dependencies
+        run: python -m pip install requests beautifulsoup4
 
       - name: Run Python automated wiki links script
         run: python .github/scripts/updateWikiLinks.py
         env:
           SHOULD_RECHECK_ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.recheck_all_links }}
+
+      - name: Run Python george pet prices script
+        run: python .github/scripts/updateGeorgePrices.py
 
       - name: Commit and push changes
         run: |
@@ -43,7 +46,7 @@ jobs:
             echo "No changes to commit"
             exit 0
           fi
-          git commit -m "Update data for Independent Wiki links"
+          git commit -m "Update data for wiki links"
           git push --force origin HEAD:bot/automated-wiki-updates
 
       - name: Create Pull Request
@@ -53,5 +56,5 @@ jobs:
           branch: bot/automated-wiki-updates
           base: master
           title: "Automated Updates"
-          body: "This pull request contains the latest data from the Independent Wiki"
+          body: "This pull request contains the latest data from the Hypixel SkyBlock Wiki"
           labels: "automated update"
