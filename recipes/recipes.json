@@ -39845,6 +39845,24 @@
       "https://hypixelskyblock.minecraft.wiki/w/Epic_Farming_Growth_Boost"
     ]
   },
+  "PET_ITEM_FARMING_SKILL_BOOST_RARE:1": {
+    "name": "§9Rare Farming Growth Boost",
+    "recipe": {
+      "A1": "SKYBLOCK_COPPER;100",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "",
+      "C2": "",
+      "A3": "",
+      "B3": "",
+      "C3": "",
+      "count": 1
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Rare_Farming_Growth_Boost"
+    ]
+  },
   "PET_ITEM_FISHING_SKILL_BOOST_COMMON:1": {
     "name": "§fCommon Fishing Growth Boost",
     "recipe": {
@@ -53922,6 +53940,23 @@
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Steak_Stake"
+    ]
+  },
+  "STEALTH;1": {
+    "name": "§fEnchanted Book",
+    "recipe": {
+      "A1": "",
+      "B1": "",
+      "C1": "",
+      "A2": "",
+      "B2": "PAPER;1",
+      "C2": "PAPER;1",
+      "A3": "",
+      "B3": "PAPER;1",
+      "C3": "MANGCORE;1"
+    },
+    "wiki": [
+      "https://hypixelskyblock.minecraft.wiki/w/Stealth"
     ]
   },
   "STEEL_CHESTPLATE:1": {
