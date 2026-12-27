@@ -3878,15 +3878,15 @@
   "BEGINNER_FISHING_SACK": {
     "name": "§fBeginner Fishing Sack",
     "recipe": {
-      "A1": "RAW_FISH:3;1",
-      "B1": "RAW_FISH:3;1",
-      "C1": "RAW_FISH:3;1",
-      "A2": "RAW_FISH:3;1",
+      "A1": "RAW_FISH;1",
+      "B1": "RAW_FISH;1",
+      "C1": "RAW_FISH;1",
+      "A2": "RAW_FISH;1",
       "B2": "LEATHER;1",
-      "C2": "RAW_FISH:3;1",
-      "A3": "RAW_FISH:3;1",
-      "B3": "RAW_FISH:3;1",
-      "C3": "RAW_FISH:3;1"
+      "C2": "RAW_FISH;1",
+      "A3": "RAW_FISH;1",
+      "B3": "RAW_FISH;1",
+      "C3": "RAW_FISH;1"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Beginner_Fishing_Sack"
@@ -31021,15 +31021,15 @@
   "LARGE_ENCHANTED_FISHING_SACK": {
     "name": "§5Large Enchanted Fishing Sack",
     "recipe": {
-      "A1": "ENCHANTED_PUFFERFISH;16",
-      "B1": "ENCHANTED_PUFFERFISH;16",
-      "C1": "ENCHANTED_PUFFERFISH;16",
-      "A2": "ENCHANTED_STRING;16",
-      "B2": "ENCHANTED_LEATHER;12",
-      "C2": "ENCHANTED_PUFFERFISH;16",
-      "A3": "ENCHANTED_PUFFERFISH;16",
-      "B3": "ENCHANTED_PUFFERFISH;16",
-      "C3": "ENCHANTED_PUFFERFISH;16"
+      "A1": "ENCHANTED_WATER_LILY;16",
+      "B1": "ENCHANTED_WATER_LILY;16",
+      "C1": "ENCHANTED_WATER_LILY;16",
+      "A2": "ENCHANTED_WATER_LILY;16",
+      "B2": "LARGE_FISHING_SACK;1",
+      "C2": "ENCHANTED_WATER_LILY;16",
+      "A3": "ENCHANTED_WATER_LILY;16",
+      "B3": "ENCHANTED_WATER_LILY;16",
+      "C3": "ENCHANTED_WATER_LILY;16"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Large_Enchanted_Fishing_Sack"
@@ -31123,15 +31123,15 @@
   "LARGE_FISHING_SACK": {
     "name": "§5Large Fishing Sack",
     "recipe": {
-      "A1": "ENCHANTED_PUFFERFISH;8",
-      "B1": "ENCHANTED_PUFFERFISH;8",
-      "C1": "ENCHANTED_PUFFERFISH;8",
-      "A2": "ENCHANTED_PUFFERFISH;8",
+      "A1": "ENCHANTED_WATER_LILY;8",
+      "B1": "ENCHANTED_WATER_LILY;8",
+      "C1": "ENCHANTED_WATER_LILY;8",
+      "A2": "ENCHANTED_WATER_LILY;8",
       "B2": "MEDIUM_FISHING_SACK;1",
-      "C2": "ENCHANTED_PUFFERFISH;8",
-      "A3": "ENCHANTED_PUFFERFISH;8",
-      "B3": "ENCHANTED_PUFFERFISH;8",
-      "C3": "ENCHANTED_PUFFERFISH;8"
+      "C2": "ENCHANTED_WATER_LILY;8",
+      "A3": "ENCHANTED_WATER_LILY;8",
+      "B3": "ENCHANTED_WATER_LILY;8",
+      "C3": "ENCHANTED_WATER_LILY;8"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Large_Fishing_Sack"
@@ -34002,15 +34002,15 @@
   "MEDIUM_FISHING_SACK": {
     "name": "§9Medium Fishing Sack",
     "recipe": {
-      "A1": "ENCHANTED_PUFFERFISH;4",
-      "B1": "ENCHANTED_PUFFERFISH;4",
-      "C1": "ENCHANTED_PUFFERFISH;4",
-      "A2": "ENCHANTED_PUFFERFISH;4",
+      "A1": "ENCHANTED_WATER_LILY;1",
+      "B1": "ENCHANTED_WATER_LILY;1",
+      "C1": "ENCHANTED_WATER_LILY;1",
+      "A2": "ENCHANTED_WATER_LILY;1",
       "B2": "SMALL_FISHING_SACK;1",
-      "C2": "ENCHANTED_PUFFERFISH;4",
-      "A3": "ENCHANTED_PUFFERFISH;4",
-      "B3": "ENCHANTED_PUFFERFISH;4",
-      "C3": "ENCHANTED_PUFFERFISH;4"
+      "C2": "ENCHANTED_WATER_LILY;1",
+      "A3": "ENCHANTED_WATER_LILY;1",
+      "B3": "ENCHANTED_WATER_LILY;1",
+      "C3": "ENCHANTED_WATER_LILY;1"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Medium_Fishing_Sack"
@@ -49104,15 +49104,15 @@
   "SMALL_FISHING_SACK": {
     "name": "§aSmall Fishing Sack",
     "recipe": {
-      "A1": "ENCHANTED_PUFFERFISH;1",
-      "B1": "ENCHANTED_PUFFERFISH;1",
-      "C1": "ENCHANTED_PUFFERFISH;1",
-      "A2": "ENCHANTED_PUFFERFISH;1",
+      "A1": "WATER_LILY;1",
+      "B1": "WATER_LILY;1",
+      "C1": "WATER_LILY;1",
+      "A2": "WATER_LILY;1",
       "B2": "BEGINNER_FISHING_SACK;1",
-      "C2": "ENCHANTED_PUFFERFISH;1",
-      "A3": "ENCHANTED_PUFFERFISH;1",
-      "B3": "ENCHANTED_PUFFERFISH;1",
-      "C3": "ENCHANTED_PUFFERFISH;1"
+      "C2": "WATER_LILY;1",
+      "A3": "WATER_LILY;1",
+      "B3": "WATER_LILY;1",
+      "C3": "WATER_LILY;1"
     },
     "wiki": [
       "https://hypixelskyblock.minecraft.wiki/w/Small_Fishing_Sack"
